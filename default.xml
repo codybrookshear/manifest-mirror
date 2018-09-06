@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<manifest>
+
 
    <!-- This file is used to let the repo tool know
         what repositories to sync to when loading
@@ -13,11 +13,13 @@
        allow the repo tool to pull from the Rosen Gerrit repositories.
   -->
 
+<manifest>
+
   <remote  name="rosen"
            fetch="http://gerrit.rosenaviation.com:8080/"
            review="http://gerrit.rosenaviation.com:8080/" />
   <default revision="var_imx-o8.1.0_1.3.0_8m"
-
+           remote="rosen"
            sync-j="4" />
 
   <!--Below are all the Variscite projects -->
@@ -657,6 +659,6 @@
   <project path="tools/tradefederation/core" name="android/platform/tools/tradefederation" groups="pdk,tradefed" />
   <project path="tools/tradefederation/contrib" name="android/platform/tools/tradefederation/contrib" groups="pdk,tradefed" />
 
-  <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
+  <repo-hooks in-project="android/platform/tools/repohooks" enabled-list="pre-upload" />
 
 </manifest>
