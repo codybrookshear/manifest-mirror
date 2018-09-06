@@ -1,0 +1,35 @@
+The included default.xml file is a manifest used by google's
+repo tool.  The repo tool uses the manifest file to know
+what, where, and which version to extract from various
+remote repositories.  This allows many different repositories
+to be extracted from various remote locations, or just one.
+
+To add additional repositores to be extracted by the repo
+tool, just add an additional project element to the manifest
+file.
+
+The following lists some possible use cases.
+
+1. Adding a project that uses the default remote.
+   - This can be accomplished as follows
+     1. Add a project element and set the attirbutes as follows
+     - path = the path to place the cloned/pulled source
+     - name = the name of the project in the repository
+     - remote = [optional] only needed when pulling from
+                something other than the default.
+     - revision = [optional] the revision to pull from the
+                  remote.  If left out the revision listed
+                  under the default element will be used.
+
+2. Adding a project that's located in a remote that's currently
+   not listed in the manifest.
+    - This can be accomplished as follows
+      1. Add a remote element near the top of the manifest where
+         the other remotes are specified.  Make sure to list the
+         fetch attirbute's location so the tool knows where clone from.
+         Also fill in the name attribute so that projects can reference
+         the remote.  The review attribute is optional but should be used if
+         cloning/pulling from a Gerrit repository.
+
+      2. Add a project element and set the remote attribute to the name
+         of the remote in that was added in step one.
