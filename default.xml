@@ -27,6 +27,7 @@
   <project path="vendor/variscite/imx-mkimage" name="android/vendor/variscite/imx-mkimage"  />
   <project path="vendor/variscite/kernel_imx" name="android/vendor/variscite/kernel_imx"  />
   <project path="vendor/variscite/uboot-imx" name="android/vendor/variscite/uboot-imx"  />
+  <project path="device/variscite" name="android/device/variscite"  />
 
 
   <!--Below are all the NXP projects -->
@@ -77,7 +78,13 @@
   <project path="system/tools/bpt" name="android/platform/system/tools/bpt" groups="pdk" />
   <project path="system/sepolicy" name="android/platform/system/sepolicy" groups="pdk" />
   <project path="external/tinyalsa" name="android/platform/external/tinyalsa" groups="pdk"  />
-
+  <project path="vendor/nxp/fsl-codec" name="android/vendor/nxp/fsl-codec"  />
+  <project path="vendor/nxp/fsl_imx_omx" name="android/vendor/nxp/fsl_imx_omx"  />
+  <project path="vendor/nxp/fsl-proprietary" name="android/vendor/nxp/fsl-proprietary"  />
+  <project path="vendor/nxp/imx-g2d-pxp" name="android/vendor/nxp/imx-g2d-pxp"  />
+  <project path="vendor/nxp/imx-vpu-cnm" name="android/vendor/nxp/imx-vpu-cnm"  />
+  <project path="vendor/nxp/imx-vpu-hantro" name="android/vendor/nxp/imx-vpu-hantro"  />
+  <project path="vendor/nxp/linux-firmware-imx" name="android/vendor/nxp/linux-firmware-imx"  />
 
 
   <!-- Below are all the AOSP projects checked out from google -->
