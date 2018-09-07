@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
+<manifest>
 
    <!-- This file is used to let the repo tool know
         what repositories to sync to when loading
@@ -13,8 +13,6 @@
        allow the repo tool to pull from the Rosen Gerrit repositories.
   -->
 
-<manifest>
-
   <remote  name="rosen"
            fetch="http://gerrit.rosenaviation.com:8080/"
            review="http://gerrit.rosenaviation.com:8080/" />
@@ -23,25 +21,25 @@
            sync-j="4" />
 
   <!--Below are all the Variscite projects -->
-  <project path="vendor/variscite/bcm_4343w_fw" name="android/variscite/bcm_4343w_fw"  />
-  <project path="vendor/variscite/can-utils" name="android/variscite/can-utils"  />
-  <project path="vendor/variscite/i2c-tools" name="android/variscite/i2c-tools"  />
-  <project path="vendor/variscite/imx-mkimage" name="android/variscite/imx-mkimage"  />
-  <project path="vendor/variscite/kernel_imx" name="android/variscite/kernel_imx"  />
-  <project path="vendor/variscite/uboot-imx" name="android/variscite/uboot-imx"  />
+  <project path="vendor/variscite/bcm_4343w_fw" name="android/vendor/variscite/bcm_4343w_fw"  />
+  <project path="vendor/variscite/can-utils" name="android/vendor/variscite/can-utils"  />
+  <project path="vendor/variscite/i2c-tools" name="android/vendor/variscite/i2c-tools"  />
+  <project path="vendor/variscite/imx-mkimage" name="android/vendor/variscite/imx-mkimage"  />
+  <project path="vendor/variscite/kernel_imx" name="android/vendor/variscite/kernel_imx"  />
+  <project path="vendor/variscite/uboot-imx" name="android/vendor/variscite/uboot-imx"  />
 
 
   <!--Below are all the NXP projects -->
-  <project path="vendor/nxp/imx-firmware" name="android/nxp/imx-firmware"  />
-  <project path="external/linux-firmware" name="android/nxp/linux-firmware"  />
-  <project path="external/qca-linux" name="android/nxp/qca-linux-calibration"  />
-  <project path="vendor/nxp-opensource/uboot-imx" name="android/nxp/uboot-imx"  />
-  <project path="vendor/nxp-opensource/imx-lib" name="android/nxp/imx-lib"  />
-  <project path="vendor/nxp-opensource/imx-mkimage" name="android/nxp/imx-mkimage"  />
-  <project path="vendor/nxp-opensource/kernel_imx" name="android/nxp/linux-imx"  />
-  <project path="device/fsl" name="android/nxp/device/fsl"  />
-  <project path="vendor/nxp-opensource/imx" name="android/nxp/platform/hardware/imx"  />
-  <project path="vendor/nxp-opensource/fsl_imx_demo" name="android/nxp/platform/packages/apps/fsl_imx_demo"  />
+  <project path="vendor/nxp/imx-firmware" name="android/vendor/nxp/imx-firmware"  />
+  <project path="external/linux-firmware" name="android/external/linux-firmware"  />
+  <project path="external/qca-linux" name="android/external/qca-linux-calibration"  />
+  <project path="vendor/nxp-opensource/uboot-imx" name="android/vendor/nxp-opensource/uboot-imx"  />
+  <project path="vendor/nxp-opensource/imx-lib" name="android/vendor/nxp-opensource/imx-lib"  />
+  <project path="vendor/nxp-opensource/imx-mkimage" name="android/vendor/nxp-opensource/imx-mkimage"  />
+  <project path="vendor/nxp-opensource/kernel_imx" name="android/vendor/nxp-opensource/kernel_imx"  />
+  <project path="device/fsl" name="android/device/fsl"  />
+  <project path="vendor/nxp-opensource/imx" name="android/vendor/nxp-opensource/imx"  />
+  <project path="vendor/nxp-opensource/fsl_imx_demo" name="android/vendor/nxp-opensource/fsl_imx_demo"  />
   <project path="build/make" name="android/nxp/platform/build" groups="pdk" >
     <copyfile src="core/root.mk" dest="Makefile" />
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
@@ -51,34 +49,34 @@
     <linkfile src="target" dest="build/target" />
     <linkfile src="tools" dest="build/tools" />
   </project>
-  <project path="build/soong" name="android/nxp/platform/build/soong" groups="pdk,tradefed" >
+  <project path="build/soong" name="android/platform/build/soong" groups="pdk,tradefed" >
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="bootable/recovery" name="android/nxp/platform/bootable/recovery" groups="pdk" />
-  <project path="external/avb" name="android/nxp/platform/external/avb" groups="pdk"  />
-  <project path="external/libdrm" name="android/nxp/platform/external/libdrm" groups="pdk"  />
-  <project path="frameworks/av" name="android/nxp/platform/frameworks/av" groups="pdk"  />
-  <project path="frameworks/base" name="android/nxp/platform/frameworks/base" groups="pdk-cw-fs,pdk-fs"  />
-  <project path="frameworks/native" name="android/nxp/platform/frameworks/native" groups="pdk"  />
-  <project path="frameworks/opt/net/wifi" name="android/nxp/platform/frameworks/opt/net/wifi" groups="pdk"  />
-  <project path="hardware/broadcom/libbt" name="android/nxp/platform/hardware/broadcom/libbt" groups="pdk"  />
-  <project path="hardware/qcom/bt" name="android/nxp/platform/hardware/qcom/bt" groups="qcom,pdk"   />
-  <project path="hardware/interfaces" name="android/nxp/platform/hardware/interfaces" groups="pdk"  />
-  <project path="packages/apps/Camera2" name="android/nxp/platform/packages/apps/Camera2" groups="pdk-fs"  />
-  <project path="packages/apps/DeskClock" name="android/nxp/platform/packages/apps/DeskClock" groups="pdk-fs" />
-  <project path="packages/apps/Gallery2" name="android/nxp/platform/packages/apps/Gallery2" groups="pdk-fs" />
-  <project path="packages/apps/LegacyCamera" name="android/nxp/platform/packages/apps/LegacyCamera" groups="pdk-fs"  />
-  <project path="packages/apps/Music" name="android/nxp/platform/packages/apps/Music" groups="pdk-fs"  />
-  <project path="packages/apps/SoundRecorder" name="android/nxp/platform/packages/apps/SoundRecorder" groups="pdk-fs"  />
-  <project path="packages/inputmethods/LatinIME" name="android/nxp/platform/packages/inputmethods/LatinIME" groups="pdk-fs" />
-  <project path="packages/services/Car" name="android/nxp/platform/packages/services/Car" groups="pdk-cw-fs,pdk-fs" />
-  <project path="system/connectivity/wificond" name="android/nxp/platform/system/connectivity/wificond" groups="pdk"  />
-  <project path="system/core" name="android/nxp/platform/system/core" groups="pdk"  />
-  <project path="system/extras" name="android/nxp/platform/system/extras" groups="pdk"  />
-  <project path="system/tools/bpt" name="android/nxp/platform/system/tools/bpt" groups="pdk" />
-  <project path="system/sepolicy" name="android/nxp/platform/system/sepolicy" groups="pdk" />
-  <project path="external/tinyalsa" name="android/nxp/platform/external/tinyalsa" groups="pdk"  />
+  <project path="bootable/recovery" name="android/platform/bootable/recovery" groups="pdk" />
+  <project path="external/avb" name="android/platform/external/avb" groups="pdk"  />
+  <project path="external/libdrm" name="android/platform/external/libdrm" groups="pdk"  />
+  <project path="frameworks/av" name="android/platform/frameworks/av" groups="pdk"  />
+  <project path="frameworks/base" name="android/platform/frameworks/base" groups="pdk-cw-fs,pdk-fs"  />
+  <project path="frameworks/native" name="android/platform/frameworks/native" groups="pdk"  />
+  <project path="frameworks/opt/net/wifi" name="android/platform/frameworks/opt/net/wifi" groups="pdk"  />
+  <project path="hardware/broadcom/libbt" name="android/platform/hardware/broadcom/libbt" groups="pdk"  />
+  <project path="hardware/qcom/bt" name="android/platform/hardware/qcom/bt" groups="qcom,pdk"   />
+  <project path="hardware/interfaces" name="android/platform/hardware/interfaces" groups="pdk"  />
+  <project path="packages/apps/Camera2" name="android/platform/packages/apps/Camera2" groups="pdk-fs"  />
+  <project path="packages/apps/DeskClock" name="android/platform/packages/apps/DeskClock" groups="pdk-fs" />
+  <project path="packages/apps/Gallery2" name="android/platform/packages/apps/Gallery2" groups="pdk-fs" />
+  <project path="packages/apps/LegacyCamera" name="android/platform/packages/apps/LegacyCamera" groups="pdk-fs"  />
+  <project path="packages/apps/Music" name="android/platform/packages/apps/Music" groups="pdk-fs"  />
+  <project path="packages/apps/SoundRecorder" name="android/platform/packages/apps/SoundRecorder" groups="pdk-fs"  />
+  <project path="packages/inputmethods/LatinIME" name="android/platform/packages/inputmethods/LatinIME" groups="pdk-fs" />
+  <project path="packages/services/Car" name="android/platform/packages/services/Car" groups="pdk-cw-fs,pdk-fs" />
+  <project path="system/connectivity/wificond" name="android/platform/system/connectivity/wificond" groups="pdk"  />
+  <project path="system/core" name="android/platform/system/core" groups="pdk"  />
+  <project path="system/extras" name="android/platform/system/extras" groups="pdk"  />
+  <project path="system/tools/bpt" name="android/platform/system/tools/bpt" groups="pdk" />
+  <project path="system/sepolicy" name="android/platform/system/sepolicy" groups="pdk" />
+  <project path="external/tinyalsa" name="android/platform/external/tinyalsa" groups="pdk"  />
 
 
 
