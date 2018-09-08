@@ -16,7 +16,7 @@
   <remote  name="rosen"
            fetch="http://gerrit.rosenaviation.com:8080/"
            review="http://gerrit.rosenaviation.com:8080/" />
-  <default revision="master_var_imx-o8.1.0_1.3.0_8m"
+  <default revision="rosen_o8.1.0_1.3.0m"
            remote="rosen"
            sync-j="4" />
 
