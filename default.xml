@@ -23,6 +23,7 @@
     <!-- Below are all android imx8 projects -->
   <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
   <project path="device/rosen/proj_k" name="imx_projects/android/device/rosen/proj_k" />
+  <project path="device/rosen/common" name="imx_projects/android/device/rosen/common" />
 
   <!--Below are all the Variscite projects -->
   <project path="vendor/variscite/bcm_4343w_fw" name="android/vendor/variscite/bcm_4343w_fw"  />
