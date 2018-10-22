@@ -22,7 +22,7 @@
 
     <!-- Below are all android imx8 projects -->
   <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
-  <project path="device/rosen/sd8_360_dev" name="imx_projects/android/device/rosen/sd8_360_dev" />
+  <project path="device/rosen/proj_k" name="imx_projects/android/device/rosen/proj_k" />
   <project path="device/rosen/common" name="imx_projects/android/device/rosen/common" />
 
   <!--Below are all the Variscite projects -->
