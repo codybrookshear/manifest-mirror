@@ -141,6 +141,7 @@
   <project path="device/rosen/common/packages/system_services/tests/power_state_test" name="imx_projects/android/device/rosen/common/packages/system_services/tests/power_state_test" />
   <project path="device/rosen/common/packages/system_services/tests/serial_test" name="imx_projects/android/device/rosen/common/packages/system_services/tests/serial_test" />
   <project path="device/rosen/common/packages/system_services/tests/external_relays_test" name="imx_projects/android/device/rosen/common/packages/system_services/tests/external_relays_test" />
+  <project path="device/rosen/common/scripts" name="imx_projects/android/device/rosen/common/scripts" />
 
   <!--Below are all the Variscite projects -->
   <project path="vendor/variscite/bcm_4343w_fw" name="android/vendor/variscite/bcm_4343w_fw"  />
