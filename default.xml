@@ -16,6 +16,10 @@
   <remote  name="rosen"
            fetch="http://gerrit.rosenaviation.com:8080/"
            review="http://gerrit.rosenaviation.com:8080/" />
+  <!-- Remote to fetch private repos via SSH -->
+  <remote  name="signing_keys"
+  		   fetch="ssh://gerrit.rosenaviation.com:29418/"
+  		   review="ssh://gerrit.rosenaviation.com:29418/" />
   <default revision="rosen_o8.1.0_1.3.0m"
            remote="rosen"
            sync-j="4" />
@@ -23,6 +27,9 @@
   <!-- Below are all rosen imx8 projects -->
   <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
   <project path="device/rosen/sd8_360_dev" name="imx_projects/android/device/rosen/sd8_360_dev" />
+  <!-- Not included by default: use $repo init -g default,-notdefault,rosen_secure -u <URL> -b <branch> -->
+  <project path="vendor/rosen/security" name="imx_projects/android/vendor/rosen/security" remote="signing_keys" groups="notdefault,rosen_secure" />
+
   <!-- Common Rosen projects -->
   <project path="device/rosen/common/variscite" name="imx_projects/android/device/rosen/common/variscite" />
   <project path="vendor/rosen/external/fw_env" name="imx_projects/android/vendor/rosen/external/fw_env" />
