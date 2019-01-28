@@ -44,6 +44,7 @@
   <project path="vendor/rosen/external/rapidjson" name="imx_projects/android/vendor/rosen/external/rapidjson" />
   <project path="vendor/rosen/external/mkimage" name="imx_projects/android/vendor/rosen/external/mkimage" />
   <project path="vendor/rosen/external/micrel_regs_bin" name="imx_projects/android/vendor/rosen/external/micrel_regs_bin" />
+  <project path="vendor/rosen/external/busybox" name="imx_projects/android/vendor/rosen/external/busybox" />
   <project path="vendor/rosen/hardware/spread_spectrum" name="imx_projects/android/vendor/rosen/hardware/spread_spectrum" />
   <project path="vendor/rosen/hardware/spidev-test" name="imx_projects/android/vendor/rosen/hardware/spidev-test" />
   <project path="vendor/rosen/hardware/fram" name="imx_projects/android/vendor/rosen/hardware/fram" />
@@ -98,6 +99,7 @@
   <project path="vendor/rosen/native/uinput_daemon" name="imx_projects/android/vendor/rosen/native/uinput_daemon" />
   <project path="vendor/rosen/native/usb_charger_mode_manager" name="imx_projects/android/vendor/rosen/native/usb_charger_mode_manager" />
   <project path="vendor/rosen/native/audio_test" name="imx_projects/android/vendor/rosen/native/audio_test" />
+  <project path="vendor/rosen/native/plugin" name="imx_projects/android/vendor/rosen/native/plugin" />
   <project path="vendor/rosen/packages/apps/flight_info_service" name="imx_projects/android/vendor/rosen/packages/apps/flight_info_service" />
   <project path="vendor/rosen/packages/apps/PowerStateService" name="imx_projects/android/vendor/rosen/packages/apps/PowerStateService" />
   <project path="vendor/rosen/packages/apps/Rexec" name="imx_projects/android/vendor/rosen/packages/apps/Rexec" />
