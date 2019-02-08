@@ -55,8 +55,6 @@
   <project path="vendor/rosen/hardware/mtd_tools" name="imx_projects/android/vendor/rosen/hardware/mtd_tools" />
   <project path="vendor/rosen/hardware/libgpio" name="imx_projects/android/vendor/rosen/hardware/libgpio" />
   <project path="vendor/rosen/hardware/rosen_sysfs" name="imx_projects/android/vendor/rosen/hardware/rosen_sysfs" />
-  <project path="vendor/rosen/native/rcvn_fpga_i2c" name="imx_projects/android/vendor/rosen/native/rcvn_fpga_i2c" />
-  <project path="vendor/rosen/native/arinc_logger" name="imx_projects/android/vendor/rosen/native/arinc_logger" />
   <project path="vendor/rosen/native/rosen_serial_port" name="imx_projects/android/vendor/rosen/native/rosen_serial_port" />
   <project path="vendor/rosen/native/android_settings" name="imx_projects/android/vendor/rosen/native/android_settings" />
   <project path="vendor/rosen/native/mstar_comm_lib" name="imx_projects/android/vendor/rosen/native/mstar_comm_lib" />
@@ -64,13 +62,9 @@
   <project path="vendor/rosen/native/rosen_socket_lib" name="imx_projects/android/vendor/rosen/native/rosen_socket_lib" />
   <project path="vendor/rosen/native/temperature_manager" name="imx_projects/android/vendor/rosen/native/temperature_manager" />
   <project path="vendor/rosen/native/state_initialize" name="imx_projects/android/vendor/rosen/native/state_initialize" />
-  <project path="vendor/rosen/native/rexec" name="imx_projects/android/vendor/rosen/native/rexec" />
   <project path="vendor/rosen/native/gpio_handler" name="imx_projects/android/vendor/rosen/native/gpio_handler" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" />
-  <project path="vendor/rosen/native/relay_handlers" name="imx_projects/android/vendor/rosen/native/relay_handlers" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" />
-  <project path="vendor/rosen/native/amc6821_handler" name="imx_projects/android/vendor/rosen/native/amc6821_handler" />
-  <project path="vendor/rosen/native/gps_decoder" name="imx_projects/android/vendor/rosen/native/gps_decoder" />
   <project path="vendor/rosen/native/state_save" name="imx_projects/android/vendor/rosen/native/state_save" />
   <project path="vendor/rosen/native/rosen_log" name="imx_projects/android/vendor/rosen/native/rosen_log" />
   <project path="vendor/rosen/native/rosen_cmd_lang" name="imx_projects/android/vendor/rosen/native/rosen_cmd_lang" />
@@ -78,78 +72,41 @@
   <project path="vendor/rosen/native/overlay_manager" name="imx_projects/android/vendor/rosen/native/overlay_manager" />
   <project path="vendor/rosen/native/mstar_communicator" name="imx_projects/android/vendor/rosen/native/mstar_communicator" />
   <project path="vendor/rosen/native/rosen_audio_tweaker" name="imx_projects/android/vendor/rosen/native/rosen_audio_tweaker" />
-  <project path="vendor/rosen/native/arinc_handler" name="imx_projects/android/vendor/rosen/native/arinc_handler" />
-  <project path="vendor/rosen/native/fpga_4k_signal_monitor" name="imx_projects/android/vendor/rosen/native/fpga_4k_signal_monitor" />
   <project path="vendor/rosen/native/power_mode_monitor" name="imx_projects/android/vendor/rosen/native/power_mode_monitor" />
-  <project path="vendor/rosen/native/rcvn_voltage_handler" name="imx_projects/android/vendor/rosen/native/rcvn_voltage_handler" />
   <project path="vendor/rosen/native/mute_mode_manager" name="imx_projects/android/vendor/rosen/native/mute_mode_manager" />
-  <project path="vendor/rosen/native/flightdata_multicaster" name="imx_projects/android/vendor/rosen/native/flightdata_multicaster" />
-  <project path="vendor/rosen/native/arinc_decoder" name="imx_projects/android/vendor/rosen/native/arinc_decoder" />
   <project path="vendor/rosen/native/log_handler" name="imx_projects/android/vendor/rosen/native/log_handler" />
   <project path="vendor/rosen/native/power_state_service" name="imx_projects/android/vendor/rosen/native/power_state_service" />
   <project path="vendor/rosen/native/tools" name="imx_projects/android/vendor/rosen/native/tools" />
   <project path="vendor/rosen/native/power_level_monitor" name="imx_projects/android/vendor/rosen/native/power_level_monitor" />
-  <project path="vendor/rosen/native/rcvn_fpga_vid_res" name="imx_projects/android/vendor/rosen/native/rcvn_fpga_vid_res" />
   <project path="vendor/rosen/native/temperature_handler" name="imx_projects/android/vendor/rosen/native/temperature_handler" />
   <project path="vendor/rosen/native/mute_daemon" name="imx_projects/android/vendor/rosen/native/mute_daemon" />
   <project path="vendor/rosen/native/gpio_key_handler" name="imx_projects/android/vendor/rosen/native/gpio_key_handler" />
   <project path="vendor/rosen/native/log_manager" name="imx_projects/android/vendor/rosen/native/log_manager" />
-  <project path="vendor/rosen/native/briefing_ctrl" name="imx_projects/android/vendor/rosen/native/briefing_ctrl" />
   <project path="vendor/rosen/native/info_screen_manager" name="imx_projects/android/vendor/rosen/native/info_screen_manager" />
   <project path="vendor/rosen/native/uinput_daemon" name="imx_projects/android/vendor/rosen/native/uinput_daemon" />
-  <project path="vendor/rosen/native/usb_charger_mode_manager" name="imx_projects/android/vendor/rosen/native/usb_charger_mode_manager" />
   <project path="vendor/rosen/native/audio_test" name="imx_projects/android/vendor/rosen/native/audio_test" />
   <project path="vendor/rosen/native/plugin" name="imx_projects/android/vendor/rosen/native/plugin" />
-  <project path="vendor/rosen/packages/apps/flight_info_service" name="imx_projects/android/vendor/rosen/packages/apps/flight_info_service" />
-  <project path="vendor/rosen/packages/apps/PowerStateService" name="imx_projects/android/vendor/rosen/packages/apps/PowerStateService" />
-  <project path="vendor/rosen/packages/apps/Rexec" name="imx_projects/android/vendor/rosen/packages/apps/Rexec" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
-  <project path="vendor/rosen/packages/apps/RosenLib" name="imx_projects/android/vendor/rosen/packages/apps/RosenLib" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" />
-  <project path="vendor/rosen/packages/apps/TempMonitorService" name="imx_projects/android/vendor/rosen/packages/apps/TempMonitorService" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" />
-  <project path="vendor/rosen/packages/apps/SerialPortTester" name="imx_projects/android/vendor/rosen/packages/apps/SerialPortTester" />
   <project path="vendor/rosen/packages/apps/RCLTester" name="imx_projects/android/vendor/rosen/packages/apps/RCLTester" />
-  <project path="vendor/rosen/packages/apps/RelayControl" name="imx_projects/android/vendor/rosen/packages/apps/RelayControl" />
   <project path="vendor/rosen/packages/apps/RosenUpgrade" name="imx_projects/android/vendor/rosen/packages/apps/RosenUpgrade" />
-  <project path="vendor/rosen/packages/apps/CommandService" name="imx_projects/android/vendor/rosen/packages/apps/CommandService" />
-  <project path="vendor/rosen/packages/apps/RosenLicenseLib" name="imx_projects/android/vendor/rosen/packages/apps/RosenLicenseLib" />
   <project path="vendor/rosen/packages/apps/LockScreen" name="imx_projects/android/vendor/rosen/packages/apps/LockScreen" />
   <project path="vendor/rosen/packages/apps/rosen_state_tester" name="imx_projects/android/vendor/rosen/packages/apps/rosen_state_tester" />
-  <project path="vendor/rosen/packages/apps/HorizonBar" name="imx_projects/android/vendor/rosen/packages/apps/HorizonBar" />
-  <project path="vendor/rosen/packages/apps/FocusKeyboard" name="imx_projects/android/vendor/rosen/packages/apps/FocusKeyboard" />
   <project path="vendor/rosen/packages/apps/Settings" name="imx_projects/android/vendor/rosen/packages/apps/Settings" />
   <project path="vendor/rosen/packages/apps/RosenInfoScreen" name="imx_projects/android/vendor/rosen/packages/apps/RosenInfoScreen" />
   <project path="vendor/rosen/packages/apps/RosenEPlate" name="imx_projects/android/vendor/rosen/packages/apps/RosenEPlate" />
-  <project path="vendor/rosen/packages/apps/SdiAudioLib" name="imx_projects/android/vendor/rosen/packages/apps/SdiAudioLib" />
   <project path="vendor/rosen/packages/apps/FieldUpgradeUtility" name="imx_projects/android/vendor/rosen/packages/apps/FieldUpgradeUtility" />
   <project path="vendor/rosen/packages/apps/RosenLauncher" name="imx_projects/android/vendor/rosen/packages/apps/RosenLauncher" />
   <project path="vendor/rosen/packages/apps/Webserver" name="imx_projects/android/vendor/rosen/packages/apps/Webserver" />
   <project path="vendor/rosen/packages/apps/rosen_state_service" name="imx_projects/android/vendor/rosen/packages/apps/rosen_state_service" />
-  <project path="vendor/rosen/packages/apps/FileManager" name="imx_projects/android/vendor/rosen/packages/apps/FileManager" />
-  <project path="vendor/rosen/packages/apps/RosenPlayer" name="imx_projects/android/vendor/rosen/packages/apps/RosenPlayer" />
   <project path="vendor/rosen/packages/system_services/serial_port" name="imx_projects/android/vendor/rosen/packages/system_services/serial_port" />
-  <project path="vendor/rosen/packages/system_services/usb_charger" name="imx_projects/android/vendor/rosen/packages/system_services/usb_charger" />
   <project path="vendor/rosen/packages/system_services/power_state" name="imx_projects/android/vendor/rosen/packages/system_services/power_state" />
-  <project path="vendor/rosen/packages/system_services/fram_access" name="imx_projects/android/vendor/rosen/packages/system_services/fram_access" />
-  <project path="vendor/rosen/packages/system_services/samba" name="imx_projects/android/vendor/rosen/packages/system_services/samba" />
-  <project path="vendor/rosen/packages/system_services/network_switch" name="imx_projects/android/vendor/rosen/packages/system_services/network_switch" />
-  <project path="vendor/rosen/packages/system_services/hon_device_settings" name="imx_projects/android/vendor/rosen/packages/system_services/hon_device_settings" />
   <project path="vendor/rosen/packages/system_services/rosen_cmd_language" name="imx_projects/android/vendor/rosen/packages/system_services/rosen_cmd_language" />
-  <project path="vendor/rosen/packages/system_services/audio_settings" name="imx_projects/android/vendor/rosen/packages/system_services/audio_settings" />
-  <project path="vendor/rosen/packages/system_services/external_relays" name="imx_projects/android/vendor/rosen/packages/system_services/external_relays" />
-  <project path="vendor/rosen/packages/system_services/color_settings" name="imx_projects/android/vendor/rosen/packages/system_services/color_settings" />
-  <project path="vendor/rosen/packages/system_services/tests/fram_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/fram_test" />
-  <project path="vendor/rosen/packages/system_services/tests/usb_charge_mode_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/usb_charge_mode_test" />
-  <project path="vendor/rosen/packages/system_services/tests/audio_settings_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/audio_settings_test" />
   <project path="vendor/rosen/packages/system_services/tests/device_settings_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/device_settings_test" />
-  <project path="vendor/rosen/packages/system_services/tests/network_switch_tests" name="imx_projects/android/vendor/rosen/packages/system_services/tests/network_switch_tests" />
-  <project path="vendor/rosen/packages/system_services/tests/samba_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/samba_test" />
   <project path="vendor/rosen/packages/system_services/tests/startup_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/startup_test" />
-  <project path="vendor/rosen/packages/system_services/tests/color_settings_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/color_settings_test" />
   <project path="vendor/rosen/packages/system_services/tests/power_state_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/power_state_test" />
   <project path="vendor/rosen/packages/system_services/tests/serial_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/serial_test" />
-  <project path="vendor/rosen/packages/system_services/tests/external_relays_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/external_relays_test" />
   <project path="vendor/rosen/scripts" name="imx_projects/android/vendor/rosen/scripts" />
   <project path="vendor/rosen/configs" name="imx_projects/android/vendor/rosen/configs" />
 
