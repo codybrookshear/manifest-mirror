@@ -108,6 +108,7 @@
   <project path="vendor/rosen/packages/system_services/tests/power_state_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/power_state_test" />
   <project path="vendor/rosen/packages/system_services/tests/serial_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/serial_test" />
   <project path="vendor/rosen/packages/system_services/tests/rosen_state_tester" name="imx_projects/android/vendor/rosen/packages/apps/rosen_state_tester" />
+  <project path="vendor/rosen/packages/system_services/tests/rosen_cmdlang_test" name="imx_projects/android/vendor/rosen/packages/apps/rosen_cmdlang_test" />
   <project path="vendor/rosen/scripts" name="imx_projects/android/vendor/rosen/scripts" />
   <project path="vendor/rosen/configs" name="imx_projects/android/vendor/rosen/configs" />
 
