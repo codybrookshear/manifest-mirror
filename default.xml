@@ -58,7 +58,6 @@
   <project path="vendor/rosen/native/rosen_serial_port" name="imx_projects/android/vendor/rosen/native/rosen_serial_port" />
   <project path="vendor/rosen/native/android_settings" name="imx_projects/android/vendor/rosen/native/android_settings" />
   <project path="vendor/rosen/native/mstar_comm_lib" name="imx_projects/android/vendor/rosen/native/mstar_comm_lib" />
-  <project path="vendor/rosen/native/color_cthulhu" name="imx_projects/android/vendor/rosen/native/color_cthulhu" />
   <project path="vendor/rosen/native/rosen_socket_lib" name="imx_projects/android/vendor/rosen/native/rosen_socket_lib" />
   <project path="vendor/rosen/native/temperature_manager" name="imx_projects/android/vendor/rosen/native/temperature_manager" />
   <project path="vendor/rosen/native/state_initialize" name="imx_projects/android/vendor/rosen/native/state_initialize" />
