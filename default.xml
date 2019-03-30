@@ -85,6 +85,7 @@
   <project path="vendor/rosen/native/uinput_daemon" name="imx_projects/android/vendor/rosen/native/uinput_daemon" />
   <project path="vendor/rosen/native/audio_test" name="imx_projects/android/vendor/rosen/native/audio_test" />
   <project path="vendor/rosen/native/plugin" name="imx_projects/android/vendor/rosen/native/plugin" />
+  <project path="vendor/rosen/native/rosen_xml" name="imx_projects/android/vendor/rosen/native/rosen_xml" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" />
