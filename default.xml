@@ -27,6 +27,7 @@
   <!-- Below are all rosen imx8 projects -->
   <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
   <project path="device/rosen/sd8_360_dev" name="imx_projects/android/device/rosen/sd8_360_dev" />
+  <project path="device/rosen/sd8_200" name="imx_projects/android/device/rosen/sd8_200" />
   <!-- Not included by default: use $repo init -g default,-notdefault,rosen_secure -u <URL> -b <branch> -->
   <project path="vendor/rosen/security" name="imx_projects/android/vendor/rosen/security" remote="signing_keys" groups="notdefault,rosen_secure" />
 
