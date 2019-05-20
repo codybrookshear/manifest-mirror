@@ -30,6 +30,7 @@
 
   <!-- Common Rosen projects -->
   <project path="device/rosen/common/variscite" name="imx_projects/android/device/rosen/common/variscite" />
+  <project path="device/rosen/common/partition" name="imx_projects/android/device/rosen/common/partition" />
 
   <!--Below are all the Variscite projects -->
   <project path="vendor/variscite/bcm_4343w_fw" name="android/vendor/variscite/bcm_4343w_fw"  />
