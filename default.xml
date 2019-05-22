@@ -104,6 +104,7 @@
   <project path="vendor/rosen/packages/system_services/power_state" name="imx_projects/android/vendor/rosen/packages/system_services/power_state" />
   <project path="vendor/rosen/packages/system_services/rosen_cmd_language" name="imx_projects/android/vendor/rosen/packages/system_services/rosen_cmd_language" />
   <project path="vendor/rosen/packages/system_services/rosen_state_service" name="imx_projects/android/vendor/rosen/packages/apps/rosen_state_service" />
+  <project path="vendor/rosen/packages/system_services/rosen_ethernet_service" name="imx_projects/android/vendor/rosen/packages/apps/rosen_ethernet_service" />
   <project path="vendor/rosen/packages/system_services/tests/device_settings_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/device_settings_test" />
   <project path="vendor/rosen/packages/system_services/tests/startup_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/startup_test" />
   <project path="vendor/rosen/packages/system_services/tests/power_state_test" name="imx_projects/android/vendor/rosen/packages/system_services/tests/power_state_test" />
