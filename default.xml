@@ -71,6 +71,7 @@
   <project path="vendor/rosen/native/rosen_audio_tweaker" name="imx_projects/android/vendor/rosen/native/rosen_audio_tweaker" />
   <project path="vendor/rosen/native/power_mode_monitor" name="imx_projects/android/vendor/rosen/native/power_mode_monitor" />
   <project path="vendor/rosen/native/mute_mode_manager" name="imx_projects/android/vendor/rosen/native/mute_mode_manager" />
+  <project path="vendor/rosen/native/source_mode_manager" name="imx_projects/android/vendor/rosen/native/source_mode_manager" />
   <project path="vendor/rosen/native/power_state_service" name="imx_projects/android/vendor/rosen/native/power_state_service" />
   <project path="vendor/rosen/native/tools" name="imx_projects/android/vendor/rosen/native/tools" />
   <project path="vendor/rosen/native/power_level_monitor" name="imx_projects/android/vendor/rosen/native/power_level_monitor" />
