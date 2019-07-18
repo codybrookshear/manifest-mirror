@@ -84,6 +84,7 @@
   <project path="vendor/rosen/native/audio_test" name="imx_projects/android/vendor/rosen/native/audio_test" />
   <project path="vendor/rosen/native/plugin" name="imx_projects/android/vendor/rosen/native/plugin" />
   <project path="vendor/rosen/native/rosen_xml" name="imx_projects/android/vendor/rosen/native/rosen_xml" />
+  <project path="vendor/rosen/native/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" />
@@ -111,7 +112,6 @@
   <!--Below are all the Variscite projects -->
   <project path="vendor/variscite/bcm_4343w_fw" name="android/vendor/variscite/bcm_4343w_fw"  />
   <project path="vendor/variscite/can-utils" name="android/vendor/variscite/can-utils"  />
-  <project path="vendor/variscite/i2c-tools" name="android/vendor/variscite/i2c-tools"  />
   <project path="vendor/variscite/kernel_imx" name="android/vendor/variscite/kernel_imx"  />
   <project path="vendor/variscite/uboot-imx" name="android/vendor/variscite/uboot-imx"  />
   <project path="device/variscite" name="android/device/variscite"  />
