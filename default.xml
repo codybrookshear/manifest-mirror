@@ -53,6 +53,7 @@
   <project path="vendor/rosen/hardware/mtd_tools" name="imx_projects/android/vendor/rosen/hardware/mtd_tools" />
   <project path="vendor/rosen/hardware/libgpio" name="imx_projects/android/vendor/rosen/hardware/libgpio" />
   <project path="vendor/rosen/hardware/rosen_sysfs" name="imx_projects/android/vendor/rosen/hardware/rosen_sysfs" />
+  <project path="vendor/rosen/hardware/lvds_to_dp_converter" name="imx_projects/android/vendor/rosen/hardware/lvds_to_dp_converter" />
   <project path="vendor/rosen/native/rosen_serial_port" name="imx_projects/android/vendor/rosen/native/rosen_serial_port" />
   <project path="vendor/rosen/native/android_settings" name="imx_projects/android/vendor/rosen/native/android_settings" />
   <project path="vendor/rosen/native/mstar_comm_lib" name="imx_projects/android/vendor/rosen/native/mstar_comm_lib" />
@@ -87,6 +88,7 @@
   <project path="vendor/rosen/native/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  />
   <project path="vendor/rosen/native/ia_som_communicator" name="imx_projects/android/vendor/rosen/native/ia_som_communicator" />
   <project path="vendor/rosen/native/rosen_spidev" name="imx_projects/android/vendor/rosen/native/rosen_spidev" />
+  <project path="vendor/rosen/native/librosen_i2c" name="imx_projects/android/vendor/rosen/native/librosen_i2c" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" />
