@@ -89,6 +89,8 @@
   <project path="vendor/rosen/native/ia_som_communicator" name="imx_projects/android/vendor/rosen/native/ia_som_communicator" />
   <project path="vendor/rosen/native/rosen_spidev" name="imx_projects/android/vendor/rosen/native/rosen_spidev" />
   <project path="vendor/rosen/native/librosen_i2c" name="imx_projects/android/vendor/rosen/native/librosen_i2c" />
+  <project path="vendor/rosen/native/libstring_helper" name="imx_projects/android/vendor/rosen/native/libstring_helper" />
+  <project path="vendor/rosen/native/uboot_env" name="imx_projects/android/vendor/rosen/native/uboot_env" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" />
