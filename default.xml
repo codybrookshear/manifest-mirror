@@ -53,6 +53,7 @@
   <project path="vendor/rosen/hardware/mtd_tools" name="imx_projects/android/vendor/rosen/hardware/mtd_tools" />
   <project path="vendor/rosen/hardware/libgpio" name="imx_projects/android/vendor/rosen/hardware/libgpio" />
   <project path="vendor/rosen/hardware/rosen_sysfs" name="imx_projects/android/vendor/rosen/hardware/rosen_sysfs" />
+  <project path="vendor/rosen/hardware/lvds_to_dp_converter" name="imx_projects/android/vendor/rosen/hardware/lvds_to_dp_converter" />
   <project path="vendor/rosen/native/rosen_serial_port" name="imx_projects/android/vendor/rosen/native/rosen_serial_port" />
   <project path="vendor/rosen/native/android_settings" name="imx_projects/android/vendor/rosen/native/android_settings" />
   <project path="vendor/rosen/native/mstar_comm_lib" name="imx_projects/android/vendor/rosen/native/mstar_comm_lib" />
@@ -72,6 +73,7 @@
   <project path="vendor/rosen/native/power_mode_monitor" name="imx_projects/android/vendor/rosen/native/power_mode_monitor" />
   <project path="vendor/rosen/native/mute_mode_manager" name="imx_projects/android/vendor/rosen/native/mute_mode_manager" />
   <project path="vendor/rosen/native/source_mode_manager" name="imx_projects/android/vendor/rosen/native/source_mode_manager" />
+  <project path="vendor/rosen/native/source_switch_handlers" name="imx_projects/android/vendor/rosen/native/source_switch_handlers" />
   <project path="vendor/rosen/native/power_state_service" name="imx_projects/android/vendor/rosen/native/power_state_service" />
   <project path="vendor/rosen/native/tools" name="imx_projects/android/vendor/rosen/native/tools" />
   <project path="vendor/rosen/native/power_level_monitor" name="imx_projects/android/vendor/rosen/native/power_level_monitor" />
@@ -85,6 +87,12 @@
   <project path="vendor/rosen/native/plugin" name="imx_projects/android/vendor/rosen/native/plugin" />
   <project path="vendor/rosen/native/rosen_xml" name="imx_projects/android/vendor/rosen/native/rosen_xml" />
   <project path="vendor/rosen/native/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  />
+  <project path="vendor/rosen/native/ia_som_communicator" name="imx_projects/android/vendor/rosen/native/ia_som_communicator" />
+  <project path="vendor/rosen/native/ia_som_temp_handler" name="imx_projects/android/vendor/rosen/native/ia_som_temp_handler" />
+  <project path="vendor/rosen/native/rosen_spidev" name="imx_projects/android/vendor/rosen/native/rosen_spidev" />
+  <project path="vendor/rosen/native/librosen_i2c" name="imx_projects/android/vendor/rosen/native/librosen_i2c" />
+  <project path="vendor/rosen/native/libstring_helper" name="imx_projects/android/vendor/rosen/native/libstring_helper" />
+  <project path="vendor/rosen/native/uboot_env" name="imx_projects/android/vendor/rosen/native/uboot_env" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" />
@@ -97,6 +105,7 @@
   <project path="vendor/rosen/packages/apps/FieldUpgradeUtility" name="imx_projects/android/vendor/rosen/packages/apps/FieldUpgradeUtility" />
   <project path="vendor/rosen/packages/apps/RosenLauncher" name="imx_projects/android/vendor/rosen/packages/apps/RosenLauncher" />
   <project path="vendor/rosen/packages/apps/Webserver" name="imx_projects/android/vendor/rosen/packages/apps/Webserver" />
+  <project path="vendor/rosen/packages/apps/rosen_updater" name="imx_projects/android/vendor/rosen/packages/apps/rosen_updater" />
   <project path="vendor/rosen/packages/apps/IntentLauncher" name="imx_projects/android/vendor/rosen/packages/apps/IntentLauncher" />
   <project path="vendor/rosen/packages/system_services/serial_port" name="imx_projects/android/vendor/rosen/packages/system_services/serial_port" />
   <project path="vendor/rosen/packages/system_services/power_state" name="imx_projects/android/vendor/rosen/packages/system_services/power_state" />
