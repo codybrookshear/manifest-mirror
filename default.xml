@@ -55,12 +55,12 @@
   <project path="vendor/rosen/hardware/rosen_sysfs" name="imx_projects/android/vendor/rosen/hardware/rosen_sysfs" />
   <project path="vendor/rosen/hardware/lvds_to_dp_converter" name="imx_projects/android/vendor/rosen/hardware/lvds_to_dp_converter" />
   <project path="vendor/rosen/native/rosen_serial_port" name="imx_projects/android/vendor/rosen/native/rosen_serial_port" />
-  <project path="vendor/rosen/native/android_settings" name="imx_projects/android/vendor/rosen/native/android_settings" />
+  <project path="vendor/rosen/native/tools/android_settings" name="imx_projects/android/vendor/rosen/native/android_settings" />
   <project path="vendor/rosen/native/mstar_comm_lib" name="imx_projects/android/vendor/rosen/native/mstar_comm_lib" />
   <project path="vendor/rosen/native/rosen_socket_lib" name="imx_projects/android/vendor/rosen/native/rosen_socket_lib" />
   <project path="vendor/rosen/native/temperature_manager" name="imx_projects/android/vendor/rosen/native/temperature_manager" />
   <project path="vendor/rosen/native/state_initialize" name="imx_projects/android/vendor/rosen/native/state_initialize" />
-  <project path="vendor/rosen/native/gpio_handler" name="imx_projects/android/vendor/rosen/native/gpio_handler" />
+  <project path="vendor/rosen/native/tools/gpio_handler" name="imx_projects/android/vendor/rosen/native/gpio_handler" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" />
   <project path="vendor/rosen/native/state_save" name="imx_projects/android/vendor/rosen/native/state_save" />
@@ -75,23 +75,21 @@
   <project path="vendor/rosen/native/source_mode_manager" name="imx_projects/android/vendor/rosen/native/source_mode_manager" />
   <project path="vendor/rosen/native/source_switch_handlers" name="imx_projects/android/vendor/rosen/native/source_switch_handlers" />
   <project path="vendor/rosen/native/power_state_service" name="imx_projects/android/vendor/rosen/native/power_state_service" />
-  <project path="vendor/rosen/native/tools" name="imx_projects/android/vendor/rosen/native/tools" />
   <project path="vendor/rosen/native/power_level_monitor" name="imx_projects/android/vendor/rosen/native/power_level_monitor" />
   <project path="vendor/rosen/native/temperature_handler" name="imx_projects/android/vendor/rosen/native/temperature_handler" />
   <project path="vendor/rosen/native/mute_daemon" name="imx_projects/android/vendor/rosen/native/mute_daemon" />
-  <project path="vendor/rosen/native/gpio_key_handler" name="imx_projects/android/vendor/rosen/native/gpio_key_handler" />
   <project path="vendor/rosen/native/log_manager" name="imx_projects/android/vendor/rosen/native/log_manager" />
   <project path="vendor/rosen/native/info_screen_manager" name="imx_projects/android/vendor/rosen/native/info_screen_manager" />
   <project path="vendor/rosen/native/uinput_daemon" name="imx_projects/android/vendor/rosen/native/uinput_daemon" />
   <project path="vendor/rosen/native/audio_test" name="imx_projects/android/vendor/rosen/native/audio_test" />
   <project path="vendor/rosen/native/plugin" name="imx_projects/android/vendor/rosen/native/plugin" />
-  <project path="vendor/rosen/native/rosen_xml" name="imx_projects/android/vendor/rosen/native/rosen_xml" />
-  <project path="vendor/rosen/native/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  />
+  <project path="vendor/rosen/native/tools/rosen_xml" name="imx_projects/android/vendor/rosen/native/rosen_xml" />
+  <project path="vendor/rosen/external/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  />
   <project path="vendor/rosen/native/ia_som_communicator" name="imx_projects/android/vendor/rosen/native/ia_som_communicator" />
   <project path="vendor/rosen/native/ia_som_temp_handler" name="imx_projects/android/vendor/rosen/native/ia_som_temp_handler" />
   <project path="vendor/rosen/native/rosen_spidev" name="imx_projects/android/vendor/rosen/native/rosen_spidev" />
-  <project path="vendor/rosen/native/librosen_i2c" name="imx_projects/android/vendor/rosen/native/librosen_i2c" />
-  <project path="vendor/rosen/native/libstring_helper" name="imx_projects/android/vendor/rosen/native/libstring_helper" />
+  <project path="vendor/rosen/native/tools/librosen_i2c" name="imx_projects/android/vendor/rosen/native/librosen_i2c" />
+  <project path="vendor/rosen/native/tools/libstring_helper" name="imx_projects/android/vendor/rosen/native/libstring_helper" />
   <project path="vendor/rosen/native/uboot_env" name="imx_projects/android/vendor/rosen/native/uboot_env" />
   <project path="vendor/rosen/native/rebootv" name="imx_projects/android/vendor/rosen/native/rebootv" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
