@@ -75,6 +75,7 @@
   <project path="vendor/rosen/native/source_mode_manager" name="imx_projects/android/vendor/rosen/native/source_mode_manager" />
   <project path="vendor/rosen/native/source_switch_handlers" name="imx_projects/android/vendor/rosen/native/source_switch_handlers" />
   <project path="vendor/rosen/native/power_state_service" name="imx_projects/android/vendor/rosen/native/power_state_service" />
+  <project path="vendor/rosen/native/tools/gpio_key" name="imx_projects/android/vendor/rosen/native/tools" />
   <project path="vendor/rosen/native/power_level_monitor" name="imx_projects/android/vendor/rosen/native/power_level_monitor" />
   <project path="vendor/rosen/native/temperature_handler" name="imx_projects/android/vendor/rosen/native/temperature_handler" />
   <project path="vendor/rosen/native/mute_daemon" name="imx_projects/android/vendor/rosen/native/mute_daemon" />
