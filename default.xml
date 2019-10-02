@@ -60,6 +60,8 @@
   <project path="vendor/rosen/native/rosen_socket_lib" name="imx_projects/android/vendor/rosen/native/rosen_socket_lib" />
   <project path="vendor/rosen/native/temperature_manager" name="imx_projects/android/vendor/rosen/native/temperature_manager" />
   <project path="vendor/rosen/native/state_initialize" name="imx_projects/android/vendor/rosen/native/state_initialize" />
+  <project path="vendor/rosen/native/tools/factory" name="imx_projects/android/vendor/rosen/native/tools/factory" />
+  <project path="vendor/rosen/native/tools/worker_thread" name="imx_projects/android/vendor/rosen/native/tools/worker_thread" />
   <project path="vendor/rosen/native/tools/gpio_handler" name="imx_projects/android/vendor/rosen/native/gpio_handler" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" />
