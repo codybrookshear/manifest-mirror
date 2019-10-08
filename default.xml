@@ -31,6 +31,7 @@
   <!-- Common Rosen projects -->
   <project path="device/rosen/common/variscite" name="imx_projects/android/device/rosen/common/variscite" />
   <project path="device/rosen/common/partition" name="imx_projects/android/device/rosen/common/partition" />
+  <project path="device/rosen/common/uuu" name="imx_projects/android/device/rosen/common/uuu" />
   <project path="vendor/rosen/external/fw_env" name="imx_projects/android/vendor/rosen/external/fw_env" />
   <project path="vendor/rosen/external/python3" name="imx_projects/android/vendor/rosen/external/python3" />
   <project path="vendor/rosen/external/iperf" name="imx_projects/android/vendor/rosen/external/iperf" />
