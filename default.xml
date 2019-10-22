@@ -102,6 +102,7 @@
   <project path="vendor/rosen/native/source_handlers/external_hdmi_handler" name="imx_projects/android/vendor/rosen/native/source_handlers/external_hdmi_handler" />
   <project path="vendor/rosen/native/source_handlers/mstar_handler" name="imx_projects/android/vendor/rosen/native/source_handlers/mstar_handler" />
   <project path="vendor/rosen/native/source_handlers/imx8_handler" name="imx_projects/android/vendor/rosen/native/source_handlers/imx8_handler" />
+  <project path="vendor/rosen/native/source_handlers/mux_handler" name="imx_projects/android/vendor/rosen/native/source_handlers/mux_handler" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" />
