@@ -102,6 +102,7 @@
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" />
   <project path="vendor/rosen/packages/apps/RCLTester" name="imx_projects/android/vendor/rosen/packages/apps/RCLTester" />
   <project path="vendor/rosen/packages/apps/RosenUpgrade" name="imx_projects/android/vendor/rosen/packages/apps/RosenUpgrade" />
+  <project path="vendor/rosen/packages/apps/rosen_ethernet_service" name="imx_projects/android/vendor/rosen/packages/apps/rosen_ethernet_service" />
   <project path="vendor/rosen/packages/apps/LockScreen" name="imx_projects/android/vendor/rosen/packages/apps/LockScreen" />
   <project path="vendor/rosen/packages/apps/Settings" name="imx_projects/android/vendor/rosen/packages/apps/Settings" />
   <project path="vendor/rosen/packages/apps/RosenInfoScreen" name="imx_projects/android/vendor/rosen/packages/apps/RosenInfoScreen" />
