@@ -92,6 +92,7 @@
   <project path="vendor/nxp/imx-vpu-hantro" name="android/vendor/nxp/imx-vpu-hantro"  />
   <project path="vendor/nxp/linux-firmware-imx" name="android/vendor/nxp/linux-firmware-imx"  />
   <project path="vendor/nxp/qca-wifi-bt" name="android/vendor/nxp/qca-wifi-bt"  />
+  <project path="vendor/nxp/mcu-sdk-auto" name="android/vendor/nxp/mcu-sdk-auto"/>
 
 
   <!-- Below are all the AOSP projects checked out from google -->
@@ -353,7 +354,6 @@
   <project path="external/oj-libjdwp" name="android/platform/external/oj-libjdwp" groups="pdk" />
   <project path="external/okhttp" name="android/platform/external/okhttp" groups="pdk" />
   <project path="external/one-true-awk" name="android/platform/external/one-true-awk" groups="pdk" />
-  <project path="external/opencv" name="android/platform/external/opencv" groups="pdk-cw-fs,pdk-fs" />
   <project path="external/owasp/sanitizer" name="android/platform/external/owasp/sanitizer" groups="pdk" />
   <project path="external/parameter-framework" name="android/platform/external/parameter-framework" groups="pdk" />
   <project path="external/pcre" name="android/platform/external/pcre" groups="pdk" />
@@ -682,6 +682,7 @@
   <project path="prebuilts/libs/libedit" name="android/platform/prebuilts/libs/libedit" groups="pdk-cw-fs,pdk-fs" />
   <project path="prebuilts/maven_repo/android" name="android/platform/prebuilts/maven_repo/android" groups="pdk-cw-fs,pdk-fs" />
   <project path="prebuilts/maven_repo/bumptech" name="android/platform/prebuilts/maven_repo/bumptech" groups="pdk-cw-fs,pdk-fs" />
+  <project path="prebuilts/maven_repo/google-play-service-client-libraries-3p" name="android/platform/prebuilts/maven_repo/google-play-service-client-libraries-3p" />
   <project path="prebuilts/misc" name="android/platform/prebuilts/misc" groups="pdk" />
   <project path="prebuilts/ndk" name="android/platform/prebuilts/ndk" groups="pdk" />
   <project path="prebuilts/ktlint" name="android/platform/prebuilts/ktlint" />
