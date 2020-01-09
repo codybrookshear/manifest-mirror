@@ -118,6 +118,7 @@
   <project path="vendor/rosen/packages/apps/Webserver" name="imx_projects/android/vendor/rosen/packages/apps/Webserver" />
   <project path="vendor/rosen/packages/apps/rosen_updater" name="imx_projects/android/vendor/rosen/packages/apps/rosen_updater" />
   <project path="vendor/rosen/packages/apps/IntentLauncher" name="imx_projects/android/vendor/rosen/packages/apps/IntentLauncher" />
+  <project path="vendor/rosen/packages/apps/ImageFrame" name="imx_projects/android/vendor/rosen/packages/apps/ImageFrame" />
   <project path="vendor/rosen/packages/system_services/serial_port" name="imx_projects/android/vendor/rosen/packages/system_services/serial_port" />
   <project path="vendor/rosen/packages/system_services/power_state" name="imx_projects/android/vendor/rosen/packages/system_services/power_state" />
   <project path="vendor/rosen/packages/system_services/rosen_cmd_language" name="imx_projects/android/vendor/rosen/packages/system_services/rosen_cmd_language" />
