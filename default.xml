@@ -44,6 +44,7 @@
   <project path="vendor/rosen/external/mkimage" name="imx_projects/android/vendor/rosen/external/mkimage" />
   <project path="vendor/rosen/external/micrel_regs_bin" name="imx_projects/android/vendor/rosen/external/micrel_regs_bin" />
   <project path="vendor/rosen/external/busybox" name="imx_projects/android/vendor/rosen/external/busybox" />
+  <project path="vendor/rosen/external/capnproto" name="imx_projects/android/vendor/rosen/external/capnproto" />
   <project path="vendor/rosen/hardware/spread_spectrum" name="imx_projects/android/vendor/rosen/hardware/spread_spectrum" />
   <project path="vendor/rosen/hardware/spidev-test" name="imx_projects/android/vendor/rosen/hardware/spidev-test" />
   <project path="vendor/rosen/hardware/fram" name="imx_projects/android/vendor/rosen/hardware/fram" />
