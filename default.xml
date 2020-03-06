@@ -67,6 +67,7 @@
   <project path="vendor/rosen/native/tools/worker_thread" name="imx_projects/android/vendor/rosen/native/tools/worker_thread" />
   <project path="vendor/rosen/native/tools/gpio_handler" name="imx_projects/android/vendor/rosen/native/gpio_handler" />
   <project path="vendor/rosen/native/tools/rosen_timer" name="imx_projects/android/vendor/rosen/native/tools/rosen_timer" />
+  <project path="vendor/rosen/native/tools/hysteresis" name="imx_projects/android/vendor/rosen/native/tools/hysteresis" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" />
   <project path="vendor/rosen/native/state_save" name="imx_projects/android/vendor/rosen/native/state_save" />
@@ -106,6 +107,7 @@
   <project path="vendor/rosen/native/source_handlers/mstar_handler" name="imx_projects/android/vendor/rosen/native/source_handlers/mstar_handler" />
   <project path="vendor/rosen/native/source_handlers/imx8_handler" name="imx_projects/android/vendor/rosen/native/source_handlers/imx8_handler" />
   <project path="vendor/rosen/native/source_handlers/mux_handler" name="imx_projects/android/vendor/rosen/native/source_handlers/mux_handler" />
+  <project path="vendor/rosen/native/ia_som_address_handler" name="imx_projects/android/vendor/rosen/native/ia_som_address_handler" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" />
