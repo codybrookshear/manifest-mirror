@@ -69,6 +69,7 @@
   <project path="vendor/rosen/native/tools/rosen_timer" name="imx_projects/android/vendor/rosen/native/tools/rosen_timer" />
   <project path="vendor/rosen/native/tools/hysteresis" name="imx_projects/android/vendor/rosen/native/tools/hysteresis" />
   <project path="vendor/rosen/native/tools/temperature_map" name="imx_projects/android/vendor/rosen/native/tools/temperature_map" />
+  <project path="vendor/rosen/native/tools/input_key_injector" name="imx_projects/android/vendor/rosen/native/tools/input_key_injector" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" />
   <project path="vendor/rosen/native/state_save" name="imx_projects/android/vendor/rosen/native/state_save" />
@@ -125,6 +126,7 @@
   <project path="vendor/rosen/packages/apps/Webserver" name="imx_projects/android/vendor/rosen/packages/apps/Webserver" />
   <project path="vendor/rosen/packages/apps/rosen_updater" name="imx_projects/android/vendor/rosen/packages/apps/rosen_updater" />
   <project path="vendor/rosen/packages/apps/IntentLauncher" name="imx_projects/android/vendor/rosen/packages/apps/IntentLauncher" />
+  <project path="vendor/rosen/packages/apps/KeyExecutor" name="imx_projects/android/vendor/rosen/packages/apps/KeyExecutor" />
   <project path="vendor/rosen/packages/system_services/serial_port" name="imx_projects/android/vendor/rosen/packages/system_services/serial_port" />
   <project path="vendor/rosen/packages/system_services/power_state" name="imx_projects/android/vendor/rosen/packages/system_services/power_state" />
   <project path="vendor/rosen/packages/system_services/rosen_cmd_language" name="imx_projects/android/vendor/rosen/packages/system_services/rosen_cmd_language" />
