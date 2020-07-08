@@ -24,8 +24,9 @@
            remote="rosen"
            sync-j="4" />
 
-  <!-- Below are all rosen imx8 projects -->
+  <!-- Below are all rosen imx projects -->
   <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
+  <project path="device/rosen/imx6" name="imx_projects/android/device/rosen/imx6" />
 
 
   <!-- Common Rosen projects -->
