@@ -32,6 +32,7 @@
   <project path="device/rosen/common/variscite" name="imx_projects/android/device/rosen/common/variscite" />
   <project path="device/rosen/common/partition" name="imx_projects/android/device/rosen/common/partition" />
   <project path="device/rosen/common/uuu" name="imx_projects/android/device/rosen/common/uuu" />
+  <project path="device/rosen/common/sepolicy" name="imx_projects/android/device/rosen/common/sepolicy" />
   <project path="vendor/rosen/external/fw_env" name="imx_projects/android/vendor/rosen/external/fw_env" />
   <project path="vendor/rosen/external/python3" name="imx_projects/android/vendor/rosen/external/python3" />
   <project path="vendor/rosen/external/iperf" name="imx_projects/android/vendor/rosen/external/iperf" />
@@ -45,6 +46,7 @@
   <project path="vendor/rosen/external/micrel_regs_bin" name="imx_projects/android/vendor/rosen/external/micrel_regs_bin" />
   <project path="vendor/rosen/external/busybox" name="imx_projects/android/vendor/rosen/external/busybox" />
   <project path="vendor/rosen/external/capnproto" name="imx_projects/android/vendor/rosen/external/capnproto" />
+  <project path="vendor/rosen/external/iproute2" name="imx_projects/android/vendor/rosen/external/iproute2" />
   <project path="vendor/rosen/hardware/spread_spectrum" name="imx_projects/android/vendor/rosen/hardware/spread_spectrum" />
   <project path="vendor/rosen/hardware/spidev-test" name="imx_projects/android/vendor/rosen/hardware/spidev-test" />
   <project path="vendor/rosen/hardware/fram" name="imx_projects/android/vendor/rosen/hardware/fram" />
