@@ -99,6 +99,7 @@
   <project path="vendor/rosen/native/tools/rosen_xml" name="imx_projects/android/vendor/rosen/native/rosen_xml" />
   <project path="vendor/rosen/external/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  />
   <project path="vendor/rosen/native/ia_som_communicator" name="imx_projects/android/vendor/rosen/native/ia_som_communicator" />
+  <project path="vendor/rosen/native/ia_som_fiber_detector" name="imx_projects/android/vendor/rosen/native/ia_som_fiber_detector" />
   <project path="vendor/rosen/native/ia_som_temp_handler" name="imx_projects/android/vendor/rosen/native/ia_som_temp_handler" />
   <project path="vendor/rosen/native/rosen_spidev" name="imx_projects/android/vendor/rosen/native/rosen_spidev" />
   <project path="vendor/rosen/native/tools/librosen_i2c" name="imx_projects/android/vendor/rosen/native/librosen_i2c" />
