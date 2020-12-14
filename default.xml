@@ -28,6 +28,9 @@
   <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
   <project path="device/rosen/imx6" name="imx_projects/android/device/rosen/imx6" />
 
+  <!-- Below are projects to support the Laird WiFi card  -->
+  <project path="laird" name="imx_projects/android/laird" />
+  <project path="hardware/marvell/wlan" name="imx_projects/android/hardware/marvell/wlan" />
 
   <!-- Common Rosen projects -->
   <project path="device/rosen/common/variscite" name="imx_projects/android/device/rosen/common/variscite" />
