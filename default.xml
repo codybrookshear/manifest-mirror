@@ -49,13 +49,23 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="build/make" name="android/platform/build/make" />
+  <project path="build/make" name="android/platform/build/make" >
+    <copyfile src="core/root.mk" dest="Makefile" />
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
   <project path="build/kati" name="android/platform/build/kati" />
   <project path="developers/build" name="android/platform/developers/build" />
   <project path="developers/samples/android" name="android/platform/developers/samples/android" />
   <project path="developers/demos" name="android/platform/developers/demos" />
   <project path="bootable/recovery" name="android/platform/bootable/recovery" />
-  <project path="device/fsl" name="android/device/fsl" />
+  <project path="device/fsl" name="android/device/fsl" >
+    <linkfile src="common/tools/imx-make.sh" dest="imx-make.sh" />
+  </project>
   <project path="device/generic/goldfish" name="android/device/generic/goldfish" />
   <project path="device/generic/mini-emulator-armv7-a-neon" name="android/device/generic/mini-emulator-armv7-a-neon" />
   <project path="device/generic/arm64" name="android/device/generic/arm64" />
@@ -702,6 +712,7 @@
   <project path="prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" name="android/platform/prebuilts/gcc/linux-x86/host/x86_64-linux-glibc2.17-4.8" />
   <project path="prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9" name="android/platform/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9" />
   <project path="prebuilts/gcc/linux-x86/mips/mips64el-linux-android-4.9" name="android/platform/prebuilts/gcc/linux-x86/mips/mips64el-linux-android-4.9" />
+  <project path="prebuilts/gcc/linux-x86/aarch64/gcc-arm-8.3-2019.03-x86_64-aarch64-linux-gnu" name="android/platform/prebuilts/gcc/linux-x86/aarch64/gcc-arm-8.3-2019.03-x86_64-aarch64-linux-gnu" />
   <project path="prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" name="android/platform/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9" />
   <project path="prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" name="android/platform/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9" />
   <project path="prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1" name="android/platform/prebuilts/gcc/darwin-x86/host/i686-apple-darwin-4.2.1" />
