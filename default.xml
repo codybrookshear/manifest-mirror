@@ -11,6 +11,14 @@
     remote="rosen"
     sync-j="16" />
 
+  <!--Rosen projects -->
+  <project path="device/rosen/common/tools" name="imx_projects/android/device/rosen/common/tools" >
+    <linkfile src="imx-make.sh" dest="imx-make.sh" />
+  </project>
+
+  <!-- Below are all rosen imx projects -->
+  <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
+
   <project path="development" name="android/platform/development" />
   <project path="frameworks/multidex" name="android/platform/frameworks/multidex" />
   <project path="frameworks/rs" name="android/platform/frameworks/rs" />
@@ -63,9 +71,7 @@
   <project path="developers/samples/android" name="android/platform/developers/samples/android" />
   <project path="developers/demos" name="android/platform/developers/demos" />
   <project path="bootable/recovery" name="android/platform/bootable/recovery" />
-  <project path="device/fsl" name="android/device/fsl" >
-    <linkfile src="common/tools/imx-make.sh" dest="imx-make.sh" />
-  </project>
+  <project path="device/fsl" name="android/device/fsl" />
   <project path="device/generic/goldfish" name="android/device/generic/goldfish" />
   <project path="device/generic/mini-emulator-armv7-a-neon" name="android/device/generic/mini-emulator-armv7-a-neon" />
   <project path="device/generic/arm64" name="android/device/generic/arm64" />
