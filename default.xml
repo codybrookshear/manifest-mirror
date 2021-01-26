@@ -27,6 +27,9 @@
   <!-- Below are all rosen imx8 projects -->
   <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
 
+  <!-- Below are projects to support the Laird WiFi card  -->
+  <project path="laird" name="imx_projects/android/laird" />
+  <project path="hardware/marvell/wlan" name="imx_projects/android/hardware/marvell/wlan" />
 
   <!-- Common Rosen projects -->
   <project path="device/rosen/common/variscite" name="imx_projects/android/device/rosen/common/variscite" />
@@ -59,6 +62,7 @@
   <project path="vendor/rosen/hardware/rosen_sysfs" name="imx_projects/android/vendor/rosen/hardware/rosen_sysfs" />
   <project path="vendor/rosen/hardware/lvds_to_dp_converter" name="imx_projects/android/vendor/rosen/hardware/lvds_to_dp_converter" />
   <project path="vendor/rosen/hardware/hdmi_redriver" name="imx_projects/android/vendor/rosen/hardware/hdmi_redriver" />
+  <project path="vendor/rosen/hardware/qca-fw" name="imx_projects/android/vendor/rosen/hardware/qca-fw" />
   <project path="vendor/rosen/native/rosen_serial_port" name="imx_projects/android/vendor/rosen/native/rosen_serial_port" />
   <project path="vendor/rosen/native/tools/android_settings" name="imx_projects/android/vendor/rosen/native/android_settings" />
   <project path="vendor/rosen/native/mstar_comm_lib" name="imx_projects/android/vendor/rosen/native/mstar_comm_lib" />
