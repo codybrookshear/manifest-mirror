@@ -18,6 +18,8 @@
 
   <!-- Below are all rosen imx projects -->
   <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
+  <project path="device/rosen/common/partition" name="imx_projects/android/device/rosen/common/partition" />
+  <project path="device/rosen/common/uuu" name="imx_projects/android/device/rosen/common/uuu" />
 
   <!-- Rosen vendor projects -->
   <project path="vendor/rosen/external/fw_env" name="imx_projects/android/vendor/rosen/external/fw_env" revision="rosen_android_common" />
