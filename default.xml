@@ -15,6 +15,7 @@
   <project path="device/rosen/common/tools" name="imx_projects/android/device/rosen/common/tools" >
     <linkfile src="imx-make.sh" dest="imx-make.sh" />
   </project>
+  <project path="device/rosen/common/sepolicy" name="imx_projects/android/device/rosen/common/sepolicy" />
 
   <!-- Below are all rosen imx projects -->
   <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
@@ -913,4 +914,3 @@
   <project path="art" name="android/platform/art" />
   <project path="pdk" name="android/platform/pdk" />
 </manifest>
-
