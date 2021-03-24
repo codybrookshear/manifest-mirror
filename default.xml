@@ -147,6 +147,7 @@
   <project path="vendor/rosen/scripts" name="imx_projects/android/vendor/rosen/scripts" revision="rosen_android_common" />
   <project path="vendor/rosen/configs" name="imx_projects/android/vendor/rosen/configs" revision="rosen_android_common" />
   <project path="vendor/rosen/build/boot_anim_link" name="imx_projects/android/vendor/rosen/build/boot_anim_link" revision="rosen_android_common" />
+  <project path="vendor/rosen/build/upgrade" name="imx_projects/android/vendor/rosen/build/upgrade" revision="rosen_android_common" />
 
   <!--Below are all the Variscite projects -->
   <project path="vendor/variscite/bcm_4343w_fw" name="android/vendor/variscite/bcm_4343w_fw"  />
