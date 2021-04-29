@@ -11,6 +11,9 @@
     remote="rosen"
     sync-j="16" />
 
+  <!-- Below is the Laird ST60 card firmware and backports project-->
+  <project path="laird" name="imx_projects/android/laird" />
+
   <!--Rosen projects -->
   <project path="device/rosen/common/tools" name="imx_projects/android/device/rosen/common/tools" >
     <linkfile src="imx-make.sh" dest="imx-make.sh" />
