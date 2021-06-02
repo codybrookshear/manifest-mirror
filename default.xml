@@ -109,6 +109,7 @@
   <project path="vendor/rosen/native/source_handlers/libsource_handler" name="imx_projects/android/vendor/rosen/native/source_handlers/libsource_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_address_handler" name="imx_projects/android/vendor/rosen/native/ia_som_address_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_power_handler" name="imx_projects/android/vendor/rosen/native/ia_som_power_handler" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/ir_handler" name="imx_projects/android/vendor/rosen/native/ir_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" revision="rosen_android_common" />
