@@ -128,6 +128,7 @@
   <project path="vendor/rosen/packages/apps/IntentLauncher" name="imx_projects/android/vendor/rosen/packages/apps/IntentLauncher" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/ImageFrame" name="imx_projects/android/vendor/rosen/packages/apps/ImageFrame" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/KeyExecutor" name="imx_projects/android/vendor/rosen/packages/apps/KeyExecutor" revision="rosen_android_common" />
+  <project path="vendor/rosen/packages/apps/FocusKeyboard" name="imx_projects/android/vendor/rosen/packages/apps/FocusKeyboard" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/system_services/serial_port" name="imx_projects/android/vendor/rosen/packages/system_services/serial_port" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/system_services/power_state" name="imx_projects/android/vendor/rosen/packages/system_services/power_state" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/system_services/rosen_cmd_language" name="imx_projects/android/vendor/rosen/packages/system_services/rosen_cmd_language" revision="rosen_android_common" />
