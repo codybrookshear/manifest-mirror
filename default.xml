@@ -66,6 +66,7 @@
   <project path="vendor/rosen/native/tools/hysteresis" name="imx_projects/android/vendor/rosen/native/tools/hysteresis" revision="rosen_android_common" />
   <project path="vendor/rosen/native/tools/temperature_map" name="imx_projects/android/vendor/rosen/native/tools/temperature_map" revision="rosen_android_common" />
   <project path="vendor/rosen/native/tools/input_key_injector" name="imx_projects/android/vendor/rosen/native/tools/input_key_injector" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/tools/registration_notifier" name="imx_projects/android/vendor/rosen/native/tools/registration_notifier" revision="rosen_android_common" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" revision="rosen_android_common" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" revision="rosen_android_common" />
   <project path="vendor/rosen/native/state_save" name="imx_projects/android/vendor/rosen/native/state_save" revision="rosen_android_common" />
@@ -111,6 +112,7 @@
   <project path="vendor/rosen/native/ia_som_power_handler" name="imx_projects/android/vendor/rosen/native/ia_som_power_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/ir_handler" name="imx_projects/android/vendor/rosen/native/ir_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_reset_handler" name="imx_projects/android/vendor/rosen/native/ia_som_reset_handler" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/device_stats_handler" name="imx_projects/android/vendor/rosen/native/device_stats_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" revision="rosen_android_common" />
