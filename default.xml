@@ -78,6 +78,8 @@
   <project path="vendor/rosen/native/tools/hysteresis" name="imx_projects/android/vendor/rosen/native/tools/hysteresis" revision="rosen_android_common" />
   <project path="vendor/rosen/native/tools/temperature_map" name="imx_projects/android/vendor/rosen/native/tools/temperature_map" revision="rosen_android_common" />
   <project path="vendor/rosen/native/tools/input_key_injector" name="imx_projects/android/vendor/rosen/native/tools/input_key_injector" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/tools/registration_notifier" name="imx_projects/android/vendor/rosen/native/tools/registration_notifier" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/tools/queue_thread_safe" name="imx_projects/android/vendor/rosen/native/tools/queue_thread_safe" revision="rosen_android_common" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" revision="rosen_android_common" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" revision="rosen_android_common" />
   <project path="vendor/rosen/native/state_save" name="imx_projects/android/vendor/rosen/native/state_save" revision="rosen_android_common" />
@@ -104,6 +106,7 @@
   <project path="vendor/rosen/native/tools/rosen_xml" name="imx_projects/android/vendor/rosen/native/rosen_xml" revision="rosen_android_common" />
   <project path="vendor/rosen/external/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_communicator" name="imx_projects/android/vendor/rosen/native/ia_som_communicator" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/ia_som_fiber_detector" name="imx_projects/android/vendor/rosen/native/ia_som_fiber_detector" revision="rosen_android_common" />
   <project path="vendor/rosen/native/pixel_refresh_handler" name="imx_projects/android/vendor/rosen/native/pixel_refresh_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_temp_handler" name="imx_projects/android/vendor/rosen/native/ia_som_temp_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/rosen_spidev" name="imx_projects/android/vendor/rosen/native/rosen_spidev" revision="rosen_android_common" />
@@ -120,6 +123,10 @@
   <project path="vendor/rosen/native/source_handlers/libsource_handler" name="imx_projects/android/vendor/rosen/native/source_handlers/libsource_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_address_handler" name="imx_projects/android/vendor/rosen/native/ia_som_address_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_power_handler" name="imx_projects/android/vendor/rosen/native/ia_som_power_handler" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/ir_handler" name="imx_projects/android/vendor/rosen/native/ir_handler" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/ia_som_reset_handler" name="imx_projects/android/vendor/rosen/native/ia_som_reset_handler" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/device_stats_handler" name="imx_projects/android/vendor/rosen/native/device_stats_handler" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/display_manager" name="imx_projects/android/vendor/rosen/native/display_manager" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" revision="rosen_android_common" />
@@ -137,6 +144,7 @@
   <project path="vendor/rosen/packages/apps/IntentLauncher" name="imx_projects/android/vendor/rosen/packages/apps/IntentLauncher" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/ImageFrame" name="imx_projects/android/vendor/rosen/packages/apps/ImageFrame" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/KeyExecutor" name="imx_projects/android/vendor/rosen/packages/apps/KeyExecutor" revision="rosen_android_common" />
+  <project path="vendor/rosen/packages/apps/FocusKeyboard" name="imx_projects/android/vendor/rosen/packages/apps/FocusKeyboard" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/system_services/serial_port" name="imx_projects/android/vendor/rosen/packages/system_services/serial_port" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/system_services/power_state" name="imx_projects/android/vendor/rosen/packages/system_services/power_state" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/system_services/rosen_cmd_language" name="imx_projects/android/vendor/rosen/packages/system_services/rosen_cmd_language" revision="rosen_android_common" />
