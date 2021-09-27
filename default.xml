@@ -115,6 +115,7 @@
   <project path="vendor/rosen/native/ia_som_reset_handler" name="imx_projects/android/vendor/rosen/native/ia_som_reset_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/device_stats_handler" name="imx_projects/android/vendor/rosen/native/device_stats_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/display_manager" name="imx_projects/android/vendor/rosen/native/display_manager" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/oled_temp_handler" name="imx_projects/android/vendor/rosen/native/oled_temp_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" revision="rosen_android_common" />
   <project path="vendor/rosen/packages/apps/BacklightOff" name="imx_projects/android/vendor/rosen/packages/apps/BacklightOff" revision="rosen_android_common" />
