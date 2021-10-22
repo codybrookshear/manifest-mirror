@@ -68,6 +68,7 @@
   <project path="vendor/rosen/native/tools/input_key_injector" name="imx_projects/android/vendor/rosen/native/tools/input_key_injector" revision="rosen_android_common" />
   <project path="vendor/rosen/native/tools/registration_notifier" name="imx_projects/android/vendor/rosen/native/tools/registration_notifier" revision="rosen_android_common" />
   <project path="vendor/rosen/native/tools/queue_thread_safe" name="imx_projects/android/vendor/rosen/native/tools/queue_thread_safe" revision="rosen_android_common" />
+  <project path="vendor/rosen/native/tools/linear_interpolator" name="imx_projects/android/vendor/rosen/native/tools/linear_interpolator" revision="rosen_android_common" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" revision="rosen_android_common" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" revision="rosen_android_common" />
   <project path="vendor/rosen/native/state_save" name="imx_projects/android/vendor/rosen/native/state_save" revision="rosen_android_common" />
