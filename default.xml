@@ -64,6 +64,7 @@
   <project path="vendor/rosen/native/tools/gpio_handler" name="imx_projects/android/vendor/rosen/native/gpio_handler" />
   <project path="vendor/rosen/native/tools/rosen_timer" name="imx_projects/android/vendor/rosen/native/tools/rosen_timer" />
   <project path="vendor/rosen/native/tools/hysteresis" name="imx_projects/android/vendor/rosen/native/tools/hysteresis" />
+  <project path="vendor/rosen/native/tools/linear_interpolator" name="imx_projects/android/vendor/rosen/native/tools/linear_interpolator" />
   <project path="vendor/rosen/native/tools/temperature_map" name="imx_projects/android/vendor/rosen/native/tools/temperature_map" />
   <project path="vendor/rosen/native/tools/input_key_injector" name="imx_projects/android/vendor/rosen/native/tools/input_key_injector" />
   <project path="vendor/rosen/native/tools/registration_notifier" name="imx_projects/android/vendor/rosen/native/tools/registration_notifier" />
@@ -97,6 +98,8 @@
   <project path="vendor/rosen/native/ia_som_fiber_detector" name="imx_projects/android/vendor/rosen/native/ia_som_fiber_detector" />
   <project path="vendor/rosen/native/pixel_refresh_handler" name="imx_projects/android/vendor/rosen/native/pixel_refresh_handler" />
   <project path="vendor/rosen/native/ia_som_temp_handler" name="imx_projects/android/vendor/rosen/native/ia_som_temp_handler" />
+  <project path="vendor/rosen/native/oled_temp_handler" name="imx_projects/android/vendor/rosen/native/oled_temp_handler" />
+  <project path="vendor/rosen/native/rgb_gain_daemon" name="imx_projects/android/vendor/rosen/native/rgb_gain_daemon" />
   <project path="vendor/rosen/native/rosen_spidev" name="imx_projects/android/vendor/rosen/native/rosen_spidev" />
   <project path="vendor/rosen/native/tools/librosen_i2c" name="imx_projects/android/vendor/rosen/native/librosen_i2c" />
   <project path="vendor/rosen/native/tools/libstring_helper" name="imx_projects/android/vendor/rosen/native/tools/libstring_helper" />
