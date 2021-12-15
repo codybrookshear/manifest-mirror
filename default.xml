@@ -100,6 +100,7 @@
   <project path="vendor/rosen/native/rosen_spidev" name="imx_projects/android/vendor/rosen/native/rosen_spidev" />
   <project path="vendor/rosen/native/tools/librosen_i2c" name="imx_projects/android/vendor/rosen/native/librosen_i2c" />
   <project path="vendor/rosen/native/tools/libstring_helper" name="imx_projects/android/vendor/rosen/native/tools/libstring_helper" />
+  <project path="vendor/rosen/native/tools/linear_interpolator" name="imx_projects/android/vendor/rosen/native/tools/linear_interpolator" />
   <project path="vendor/rosen/native/tools/libnetwork_settings" name="imx_projects/android/vendor/rosen/native/tools/libnetwork_settings" />
   <project path="vendor/rosen/native/tools/device_generator" name="imx_projects/android/vendor/rosen/native/tools/device_generator" />
   <project path="vendor/rosen/native/uboot_env" name="imx_projects/android/vendor/rosen/native/uboot_env" />
@@ -112,6 +113,8 @@
   <project path="vendor/rosen/native/ia_som_address_handler" name="imx_projects/android/vendor/rosen/native/ia_som_address_handler" />
   <project path="vendor/rosen/native/ia_som_power_handler" name="imx_projects/android/vendor/rosen/native/ia_som_power_handler" />
   <project path="vendor/rosen/native/ir_handler" name="imx_projects/android/vendor/rosen/native/ir_handler" />
+  <project path="vendor/rosen/native/oled_temp_handler" name="imx_projects/android/vendor/rosen/native/oled_temp_handler" />
+  <project path="vendor/rosen/native/rgb_gain_daemon" name="imx_projects/android/vendor/rosen/native/rgb_gain_daemon" />
   <project path="vendor/rosen/native/ia_som_reset_handler" name="imx_projects/android/vendor/rosen/native/ia_som_reset_handler" />
   <project path="vendor/rosen/native/device_stats_handler" name="imx_projects/android/vendor/rosen/native/device_stats_handler" />
   <project path="vendor/rosen/native/display_manager" name="imx_projects/android/vendor/rosen/native/display_manager" />
