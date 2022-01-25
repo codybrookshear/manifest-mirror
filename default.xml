@@ -7,7 +7,7 @@
   <remote  name="signing_keys"
     fetch="ssh://gerrit.rosenaviation.com:29418/"
     review="ssh://gerrit.rosenaviation.com:29418/" />
-  <default revision="rosen_android-10.0.0_2.3.0-ga-var01"
+  <default revision="112045_A0001"
     remote="rosen"
     sync-j="16" />
 
