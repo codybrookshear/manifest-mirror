@@ -11,7 +11,20 @@
     remote="rosen"
     sync-j="16" />
 
-  <project path="build/make" name="platform/build" groups="pdk" >
+  <!--Rosen projects -->
+  <!-- To Be Added -->
+
+  <!-- Below are all rosen imx projects -->
+  <!-- To Be Added -->
+
+  <!-- Rosen vendor projects -->  
+  <!-- To Be Added -->
+
+  <project path="build/soong" name="android/platform/build/soong" groups="pdk,tradefed" >
+    <linkfile src="root.bp" dest="Android.bp" />
+    <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
+  </project>
+  <project path="build/make" name="android/platform/build" groups="pdk" >
     <copyfile src="core/root.mk" dest="Makefile" />
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
@@ -20,15 +33,7 @@
     <linkfile src="target" dest="build/target" />
     <linkfile src="tools" dest="build/tools" />
   </project>
-    <project path="build/soong" name="platform/build/soong" groups="pdk,tradefed" >
-    <linkfile src="root.bp" dest="Android.bp" />
-    <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
-  </project>
   <project path="art" name="android/platform/art" />
-  <project path="platform_testing" name="android/platform/platform_testing" />
-  <project path="libcore" name="android/platform/libcore" />
-  <project path="build/soong" name="android/platform/build/soong" />
-  <project path="build/make" name="android/platform/build/make" />
   <project path="build/blueprint" name="android/platform/build/blueprint" />
   <project path="prebuilts/checkcolor" name="android/platform/prebuilts/checkcolor" />
   <project path="prebuilts/jdk/jdk9" name="android/platform/prebuilts/jdk/jdk9" />
@@ -55,7 +60,9 @@
   <project path="prebuilts/bundletool" name="android/platform/prebuilts/bundletool" />
   <project path="prebuilts/clang/host/darwin-x86" name="android/platform/prebuilts/clang/host/darwin-x86" />
   <project path="prebuilts/clang/host/linux-x86" name="android/platform/prebuilts/clang/host/linux-x86" />
-  <project path="prebuilts/sdk" name="android/platform/prebuilts/sdk" />
+  <project path="prebuilts/sdk" name="android/platform/prebuilts/sdk" groups="pdk" clone-depth="1" >
+    <linkfile src="current/androidx-README.md" dest="frameworks/support.md" />
+  </project>
   <project path="prebuilts/remoteexecution-client" name="android/platform/prebuilts/remoteexecution-client" />
   <project path="prebuilts/misc" name="android/platform/prebuilts/misc" />
   <project path="prebuilts/go/darwin-x86" name="android/platform/prebuilts/go/darwin-x86" />
@@ -89,9 +96,6 @@
   <project path="prebuilts/asuite" name="android/platform/prebuilts/asuite" />
   <project path="prebuilts/fuchsia_sdk" name="android/platform/prebuilts/fuchsia_sdk" />
   <project path="prebuilts/clang-tools" name="android/platform/prebuilts/clang-tools" />
-  <project path="prebuilts/sdk" name="platform/prebuilts/sdk" groups="pdk" clone-depth="1" >
-    <linkfile src="current/androidx-README.md" dest="frameworks/support.md" />
-  </project>
   <project path="system/nvram" name="android/platform/system/nvram" />
   <project path="system/core" name="android/platform/system/core" />
   <project path="system/vold" name="android/platform/system/vold" />
@@ -141,11 +145,14 @@
   <project path="system/libsysprop" name="android/platform/system/libsysprop" />
   <project path="system/bpf" name="android/platform/system/bpf" />
   <project path="pdk" name="android/platform/pdk" />
+  <project path="platform_testing" name="android/platform/platform_testing" groups="pdk-fs,pdk-cw-fs,cts" />
   <project path="compatibility/cdd" name="android/platform/compatibility/cdd" />
   <project path="device/ti/beagle_x15" name="android/device/ti/beagle_x15" />
   <project path="device/ti/beagle_x15-kernel" name="android/device/ti/beagle_x15-kernel" />
   <project path="device/google_car" name="android/device/google_car" />
-  <project path="device/nxp" name="android/device/nxp" />
+  <project path="device/nxp" name="android/device/fsl" >
+    <linkfile src="common/tools/imx-make.sh" dest="imx-make.sh" />
+  </project>
   <project path="device/variscite" name="android/device/variscite" />
   <project path="device/sample" name="android/device/sample" />
   <project path="device/linaro/poplar-kernel" name="android/device/linaro/poplar-kernel" />
@@ -197,9 +204,6 @@
   <project path="device/amlogic/yukawa-kernel" name="android/device/amlogic/yukawa-kernel" />
   <project path="device/amlogic/yukawa" name="android/device/amlogic/yukawa" />
   <project path="device/mediatek/wembley-sepolicy" name="android/device/mediatek/wembley-sepolicy" />
-  <project path="device/nxp" name="device/fsl" remote="android-imx-orig" revision="refs/tags/android-11.0.0_1.0.0" >
-    <linkfile src="common/tools/imx-make.sh" dest="imx-make.sh" />
-  </project>
   <project path="cts" name="android/platform/cts" />
   <project path="tools/repohooks" name="android/platform/tools/repohooks" />
   <project path="tools/ndkports" name="android/platform/tools/ndkports" />
@@ -229,6 +233,7 @@
   <project path="development" name="android/platform/development" />
   <project path="bootable/recovery" name="android/platform/bootable/recovery" />
   <project path="libnativehelper" name="android/platform/libnativehelper" />
+  <project path="libcore" name="android/platform/libcore" groups="pdk" />
   <project path="vendor/nxp/fsl-codec" name="android/vendor/nxp/fsl-codec" />
   <project path="vendor/nxp/linux-firmware-imx" name="android/vendor/nxp/linux-firmware-imx" />
   <project path="vendor/nxp/imx-seco" name="android/vendor/nxp/imx-seco" />
@@ -268,7 +273,10 @@
   <project path="hardware/qcom/data/ipacfg-mgr" name="android/platform/hardware/qcom/data/ipacfg-mgr" />
   <project path="hardware/qcom/media" name="android/platform/hardware/qcom/media" />
   <project path="hardware/qcom/sdm845/gps" name="android/platform/hardware/qcom/sdm845/gps" />
-  <project path="hardware/qcom/sdm845/data/ipacfg-mgr" name="android/platform/hardware/qcom/sdm845/data/ipacfg-mgr" />
+  <project path="hardware/qcom/sdm845/data/ipacfg-mgr" name="android/platform/hardware/qcom/sdm845/data/ipacfg-mgr" groups="generic_fs,vendor,qcom_sdm845" >
+    <linkfile src="os_pickup.mk" dest="hardware/qcom/sdm845/Android.mk" />
+    <linkfile src="os_pickup.bp" dest="hardware/qcom/sdm845/Android.bp" />
+  </project>
   <project path="hardware/qcom/sdm845/media" name="android/platform/hardware/qcom/sdm845/media" />
   <project path="hardware/qcom/sdm845/bt" name="android/platform/hardware/qcom/sdm845/bt" />
   <project path="hardware/qcom/sdm845/vr" name="android/platform/hardware/qcom/sdm845/vr" />
@@ -276,15 +284,24 @@
   <project path="hardware/qcom/sdm845/thermal" name="android/platform/hardware/qcom/sdm845/thermal" />
   <project path="hardware/qcom/msm8x09" name="android/platform/hardware/qcom/msm8x09" />
   <project path="hardware/qcom/msm8996" name="android/platform/hardware/qcom/msm8996" />
-  <project path="hardware/qcom/sm7150/gps" name="android/platform/hardware/qcom/sm7150/gps" />
-  <project path="hardware/qcom/sm8150p/gps" name="android/platform/hardware/qcom/sm8150p/gps" />
+  <project path="hardware/qcom/sm7150/gps" name="android/platform/hardware/qcom/sm7150/gps" groups="qcom_sm7150" >
+    <linkfile src="os_pickup.mk" dest="hardware/qcom/sm7150/Android.mk" />
+    <linkfile src="os_pickup.bp" dest="hardware/qcom/sm7150/Android.bp" />
+  </project>
+  <project path="hardware/qcom/sm8150p/gps" name="android/platform/hardware/qcom/sm8150p/gps" groups="qcom_sm8150p" >
+    <linkfile src="os_pickup.mk" dest="hardware/qcom/sm8150p/Android.mk" />
+    <linkfile src="os_pickup.bp" dest="hardware/qcom/sm8150p/Android.bp" />
+  </project>
   <project path="hardware/qcom/camera" name="android/platform/hardware/qcom/camera" />
   <project path="hardware/qcom/wlan" name="android/platform/hardware/qcom/wlan" />
   <project path="hardware/qcom/power" name="android/platform/hardware/qcom/power" />
   <project path="hardware/qcom/bootctrl" name="android/platform/hardware/qcom/bootctrl" />
   <project path="hardware/qcom/msm8x84" name="android/platform/hardware/qcom/msm8x84" />
   <project path="hardware/qcom/sm8150/gps" name="android/platform/hardware/qcom/sm8150/gps" />
-  <project path="hardware/qcom/sm8150/data/ipacfg-mgr" name="android/platform/hardware/qcom/sm8150/data/ipacfg-mgr" />
+  <project path="hardware/qcom/sm8150/data/ipacfg-mgr" name="android/platform/hardware/qcom/sm8150/data/ipacfg-mgr" groups="qcom_sm8150" >
+    <linkfile src="os_pickup.mk" dest="hardware/qcom/sm8150/Android.mk" />
+    <linkfile src="os_pickup.bp" dest="hardware/qcom/sm8150/Android.bp" />
+  </project>
   <project path="hardware/qcom/sm8150/media" name="android/platform/hardware/qcom/sm8150/media" />
   <project path="hardware/qcom/sm8150/vr" name="android/platform/hardware/qcom/sm8150/vr" />
   <project path="hardware/qcom/sm8150/display" name="android/platform/hardware/qcom/sm8150/display" />
@@ -308,22 +325,6 @@
   <project path="hardware/libhardware" name="android/platform/hardware/libhardware" />
   <project path="hardware/broadcom/libbt" name="android/platform/hardware/broadcom/libbt" />
   <project path="hardware/broadcom/wlan" name="android/platform/hardware/broadcom/wlan" />
-    <project path="hardware/qcom/sdm845/data/ipacfg-mgr" name="platform/hardware/qcom/sdm845/data/ipacfg-mgr" groups="generic_fs,vendor,qcom_sdm845" >
-    <linkfile src="os_pickup.mk" dest="hardware/qcom/sdm845/Android.mk" />
-    <linkfile src="os_pickup.bp" dest="hardware/qcom/sdm845/Android.bp" />
-  </project>
-  <project path="hardware/qcom/sm7150/gps" name="platform/hardware/qcom/sm7150/gps" groups="qcom_sm7150" >
-    <linkfile src="os_pickup.mk" dest="hardware/qcom/sm7150/Android.mk" />
-    <linkfile src="os_pickup.bp" dest="hardware/qcom/sm7150/Android.bp" />
-  </project>
-  <project path="hardware/qcom/sm8150/data/ipacfg-mgr" name="platform/hardware/qcom/sm8150/data/ipacfg-mgr" groups="qcom_sm8150" >
-    <linkfile src="os_pickup.mk" dest="hardware/qcom/sm8150/Android.mk" />
-    <linkfile src="os_pickup.bp" dest="hardware/qcom/sm8150/Android.bp" />
-  </project>
-  <project path="hardware/qcom/sm8150p/gps" name="platform/hardware/qcom/sm8150p/gps" groups="qcom_sm8150p" >
-    <linkfile src="os_pickup.mk" dest="hardware/qcom/sm8150p/Android.mk" />
-    <linkfile src="os_pickup.bp" dest="hardware/qcom/sm8150p/Android.bp" />
-  </project>
   <project path="developers/samples/android" name="android/platform/developers/samples/android" />
   <project path="developers/build" name="android/platform/developers/build" />
   <project path="developers/demos" name="android/platform/developers/demos" />
