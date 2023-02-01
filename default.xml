@@ -12,12 +12,17 @@
     sync-j="16" />
 
   <!--Rosen projects -->
-  <!-- To Be Added -->
-
+  <project path="device/rosen/common/tools" name="imx_projects/android/device/rosen/common/tools" >
+    <linkfile src="imx-make.sh" dest="imx-make.sh" />
+  </project>
+  <project path="device/rosen/common/sepolicy" name="imx_projects/android/device/rosen/common/sepolicy" />
+  
   <!-- Below are all rosen imx projects -->
-  <!-- To Be Added -->
+  <project path="device/rosen/imx8" name="imx_projects/android/device/rosen/imx8" />
+  <project path="device/rosen/common/partition" name="imx_projects/android/device/rosen/common/partition" />
+  <project path="device/rosen/common/uuu" name="imx_projects/android/device/rosen/common/uuu" />
 
-  <!-- Rosen vendor projects -->  
+  <!-- Rosen vendor projects -->
   <!-- To Be Added -->
 
   <project path="build/soong" name="android/platform/build/soong" groups="pdk,tradefed" >
