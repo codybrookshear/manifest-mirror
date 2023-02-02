@@ -155,9 +155,6 @@
   <project path="device/ti/beagle_x15" name="android/device/ti/beagle_x15" />
   <project path="device/ti/beagle_x15-kernel" name="android/device/ti/beagle_x15-kernel" />
   <project path="device/google_car" name="android/device/google_car" />
-  <project path="device/nxp" name="android/device/fsl" >
-    <linkfile src="common/tools/imx-make.sh" dest="imx-make.sh" />
-  </project>
   <project path="device/variscite" name="android/device/variscite" />
   <project path="device/sample" name="android/device/sample" />
   <project path="device/linaro/poplar-kernel" name="android/device/linaro/poplar-kernel" />
