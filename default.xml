@@ -9,7 +9,7 @@
     fetch="ssh://gerrit.rosenaviation.com:29418/"
     review="ssh://gerrit.rosenaviation.com:29418/" />
 
-  <default revision="master_android-12.0.0_2.0.0"
+  <default revision="rosen_android-12.0.0_2.0.0"
     remote="rosen"
     sync-j="16" />
 
