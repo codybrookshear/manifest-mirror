@@ -90,7 +90,6 @@
   <project path="device/sample" name="android/device/sample" />
   <project path="device/ti/beagle_x15" name="android/device/ti/beagle_x15" />
   <project path="device/ti/beagle_x15-kernel" name="android/device/ti/beagle_x15-kernel" />
-  <project path="device/variscite" name="android/device/variscite" />
   <project path="external/aac" name="android/platform/external/aac" />
   <project path="external/abseil-cpp" name="android/platform/external/abseil-cpp" />
   <project path="external/adhd" name="android/platform/external/adhd" />
