@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+<include name="aosp-android-12.0.0_2.0.0.xml"/>
+
+ <!-- For varigit .-->
+<project path="vendor/variscite/kernel_imx" name="android/vendor/variscite/kernel_imx" />
+<project path="vendor/variscite/uboot-imx" name="android/vendor/variscite/uboot-imx" />
+<project path="device/variscite/" name="android/device/variscite" />
+<project path="vendor/variscite/can-utils" name="android/vendor/variscite/can-utils" />
+<project path="vendor/variscite/arm-trusted-firmware" name="android/vendor/variscite/arm-trusted-firmware" />
+
+<project path="external/wireless-regdb" name="android/platform/external/wireless-regdb" />
+
+<project path="vendor/nxp/imx-firmware" name="android/vendor/nxp/imx-firmware" />
+
+<!-- For imx public git. -->
+<project path="vendor/nxp-opensource/uboot-imx" name="android/vendor/nxp-opensource/uboot-imx" />
+<project path="vendor/nxp-opensource/arm-trusted-firmware" name="android/vendor/nxp-opensource/arm-trusted-firmware" />
+<project path="vendor/nxp-opensource/imx-lib" name="android/vendor/nxp-opensource/imx-lib" />
+<project path="vendor/nxp-opensource/imx-mkimage" name="android/vendor/nxp-opensource/imx-mkimage" />
+<project path="vendor/nxp-opensource/libdrm-imx" name="android/vendor/nxp-opensource/libdrm-imx" />
+<project path="vendor/nxp-opensource/nn-imx" name="android/vendor/nxp-opensource/nn-imx" />
+<project path="vendor/nxp-opensource/nxp-mwifiex" name="android/vendor/nxp-opensource/nxp-mwifiex" />
+<project path="vendor/nxp-opensource/verisilicon_sw_isp_vvcam" name="android/vendor/nxp-opensource/verisilicon_sw_isp_vvcam" />
+<project path="vendor/nxp/vpu_wrapper" name="android/vendor/nxp/vpu_wrapper" />
+
+<project path="device/nxp" name="android/device/nxp" >
+<linkfile src="common/tools/imx-make.sh" dest="imx-make.sh" />
+</project>
+<project path="vendor/nxp-opensource/imx" name="android/vendor/nxp-opensource/imx" />
+<project path="vendor/nxp-opensource/fsl_imx_demo" name="android/vendor/nxp-opensource/fsl_imx_demo" />
+<project path="hardware/nxp/libbt" name="android/platform/hardware/nxp/libbt" />
+<project path="hardware/nxp/wlan" name="android/platform/hardware/nxp/wlan" />
+
+
+<!-- For imx changed aosp git. -->
+<project path="bootable/recovery" name="android/platform/bootable/recovery" />
+<project path="development" name="android/platform/development" />
+<project path="packages/apps/Camera2" name="android/platform/packages/apps/Camera2" />
+<project path="packages/apps/Settings" name="android/platform/packages/apps/Settings" />
+<project path="hardware/google/camera" name="android/platform/hardware/google/camera" />
+<project path="external/tinyalsa" name="android/platform/external/tinyalsa" />
+<project path="external/wpa_supplicant_8" name="android/platform/external/wpa_supplicant_8" />
+<project path="frameworks/av" name="android/platform/frameworks/av" />
+<project path="frameworks/base" name="android/platform/frameworks/base" />
+<project path="frameworks/native" name="android/platform/frameworks/native" />
+<project path="frameworks/opt/net/wifi" name="android/platform/frameworks/opt/net/wifi" />
+<project path="hardware/interfaces" name="android/platform/hardware/interfaces" />
+<project path="kernel/configs" name="android/platform/kernel/configs" />
+<project path="packages/providers/MediaProvider" name="android/platform/packages/providers/MediaProvider" />
+<project path="system/bt" name="android/platform/system/bt" />
+<project path="system/core" name="android/platform/system/core" />
+<project path="system/keymaster" name="android/platform/system/keymaster" />
+<project path="system/memory/libion" name="android/platform/system/memory/libion" />
+<project path="system/vold" name="android/platform/system/vold" />
+<project path="system/hardware/interfaces" name="android/platform/system/hardware/interfaces" />
+<project path="packages/apps/SoundRecorder" name="android/platform/packages/apps/SoundRecorder" />
+<project path="system/teeui" name="android/platform/system/teeui" />
+
+<!-- For 3rd party public git. -->
+<project path="external/glm" name="android/platform/external/glm" />
+</manifest>

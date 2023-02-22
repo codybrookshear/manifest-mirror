@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <default revision="rosen_android-12.0.0_2.0.0"
+    remote="rosen"
+    sync-j="16" />
+  <remote  name="rosen"
+    fetch="http://gerrit.rosenaviation.com:8080/"
+    review="http://gerrit.rosenaviation.com:8080/" />
+  <!-- Remote to fetch private repos via SSH -->
+  <remote  name="signing_keys"
+    fetch="ssh://gerrit.rosenaviation.com:29418/"
+    review="ssh://gerrit.rosenaviation.com:29418/" />
+
+  <!-- Variscite and AOSP projects -->
+  <include name="var-imx-android-12.0.0_2.0.0.xml"/>
+
+</manifest>
