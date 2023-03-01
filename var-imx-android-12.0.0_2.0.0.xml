@@ -26,7 +26,7 @@
 <project path="vendor/nxp/vpu_wrapper" name="android/vendor/nxp/vpu_wrapper" />
 
 <project path="device/nxp" name="android/device/nxp" >
-<linkfile src="common/tools/imx-make.sh" dest="imx-make.sh" />
+    <linkfile src="common/tools/imx-make.sh" dest="var-make.sh" />
 </project>
 <project path="vendor/nxp-opensource/imx" name="android/vendor/nxp-opensource/imx" />
 <project path="vendor/nxp-opensource/fsl_imx_demo" name="android/vendor/nxp-opensource/fsl_imx_demo" />
