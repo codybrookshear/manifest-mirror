@@ -15,4 +15,11 @@
   <!-- Variscite and AOSP projects -->
   <include name="var-imx-android-12.0.0_2.0.0.xml"/>
 
+  <!-- Rosen external projects -->
+  <project path="vendor/rosen/external/yavta" name="imx_projects/android/vendor/rosen/external/yavta" />
+  <project path="vendor/rosen/external/v4l-utils" name="imx_projects/android/vendor/rosen/external/v4l-utils" />
+
+  <!-- Rosen vendor projects -->
+  <!-- To Be Added -->
+
 </manifest>

@@ -24,6 +24,10 @@
   <project path="device/rosen/common/partition" name="imx_projects/android/device/rosen/common/partition" />
   <project path="device/rosen/common/uuu" name="imx_projects/android/device/rosen/common/uuu" />
 
+  <!-- Rosen external projects -->
+  <project path="vendor/rosen/external/yavta" name="imx_projects/android/vendor/rosen/external/yavta" />
+  <project path="vendor/rosen/external/v4l-utils" name="imx_projects/android/vendor/rosen/external/v4l-utils" />
+
   <!-- Rosen vendor projects -->
   <!-- To Be Added -->
 
