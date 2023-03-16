@@ -34,7 +34,6 @@
   <project path="vendor/rosen/external/memtester" name="imx_projects/android/vendor/rosen/external/memtester" />
   <project path="vendor/rosen/external/boost_libs" name="imx_projects/android/vendor/rosen/external/boost_libs" />
   <project path="vendor/rosen/external/ddcci" name="imx_projects/android/vendor/rosen/external/ddcci" />
-  <project path="vendor/rosen/external/android_external_ethtool" name="imx_projects/android/vendor/rosen/external/android_external_ethtool" />
   <project path="vendor/rosen/external/pugixml" name="imx_projects/android/vendor/rosen/external/pugixml" />
   <project path="vendor/rosen/external/rapidjson" name="imx_projects/android/vendor/rosen/external/rapidjson" />
   <project path="vendor/rosen/external/mkimage" name="imx_projects/android/vendor/rosen/external/mkimage" />
