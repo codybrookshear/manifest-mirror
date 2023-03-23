@@ -18,8 +18,9 @@
   <!-- Rosen external projects -->
   <project path="vendor/rosen/external/yavta" name="imx_projects/android/vendor/rosen/external/yavta" />
   <project path="vendor/rosen/external/v4l-utils" name="imx_projects/android/vendor/rosen/external/v4l-utils" />
-
+  <project path="vendor/rosen/external/busybox" name="imx_projects/android/vendor/rosen/external/busybox" />
+  
   <!-- Rosen vendor projects -->
-  <!-- To Be Added -->
+  <project path="vendor/rosen/scripts" name="imx_projects/android/vendor/rosen/scripts" />
 
 </manifest>
