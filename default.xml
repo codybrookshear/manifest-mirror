@@ -7,7 +7,7 @@
   <remote  name="signing_keys"
     fetch="ssh://gerrit.rosenaviation.com:29418/"
     review="ssh://gerrit.rosenaviation.com:29418/" />
-  <default revision="112631_A0001"
+  <default revision="112631_A0002"
     remote="rosen"
     sync-j="16" />
 
@@ -96,7 +96,7 @@
   <project path="vendor/rosen/external/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_communicator" name="imx_projects/android/vendor/rosen/native/ia_som_communicator" revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_fiber_detector" name="imx_projects/android/vendor/rosen/native/ia_som_fiber_detector" revision="rosen_android_common" />
-  <project path="vendor/rosen/native/pixel_refresh_handler" name="imx_projects/android/vendor/rosen/native/pixel_refresh_handler" revision="112631_A0001" />
+  <project path="vendor/rosen/native/pixel_refresh_handler" name="imx_projects/android/vendor/rosen/native/pixel_refresh_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/ia_som_temp_handler" name="imx_projects/android/vendor/rosen/native/ia_som_temp_handler" revision="rosen_android_common" />
   <project path="vendor/rosen/native/rosen_spidev" name="imx_projects/android/vendor/rosen/native/rosen_spidev" revision="rosen_android_common" />
   <project path="vendor/rosen/native/tools/librosen_i2c" name="imx_projects/android/vendor/rosen/native/librosen_i2c" revision="rosen_android_common" />
