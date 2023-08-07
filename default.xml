@@ -7,7 +7,7 @@
   <remote  name="signing_keys"
     fetch="ssh://gerrit.rosenaviation.com:29418/"
     review="ssh://gerrit.rosenaviation.com:29418/" />
-  <default revision="112750_B0001"
+  <default revision="112750_A0001"
     remote="rosen"
     sync-j="16" />
 
