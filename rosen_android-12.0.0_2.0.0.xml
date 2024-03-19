@@ -121,6 +121,7 @@
   <project path="vendor/rosen/native/oled_temp_handler" name="imx_projects/android/vendor/rosen/native/oled_temp_handler" />
   <project path="vendor/rosen/native/rgb_gain_daemon" name="imx_projects/android/vendor/rosen/native/rgb_gain_daemon" />
   <project path="vendor/rosen/native/usb_power_daemon" name="imx_projects/android/vendor/rosen/native/usb_power_daemon" />
+  <project path="vendor/rosen/native/sdi_lock_daemon" name="imx_projects/android/vendor/rosen/native/sdi_lock_daemon" />
   <project path="vendor/rosen/native/rotation_grogar" name="imx_projects/android/vendor/rosen/native/rotation_grogar" />
   <project path="vendor/rosen/packages/apps/AlertCardService" name="imx_projects/android/vendor/rosen/packages/apps/AlertCardService" />
   <project path="vendor/rosen/packages/apps/RosenLog" name="imx_projects/android/vendor/rosen/packages/apps/RosenLog" />
