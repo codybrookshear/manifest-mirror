@@ -25,10 +25,9 @@
   <project path="device/rosen/common/uuu" name="imx_projects/android/device/rosen/common/uuu" />
 
   <!-- Rosen external projects -->
+  <project path="vendor/rosen/external/stm32flash" name="imx_projects/android/vendor/rosen/external/stm32flash" />
   <project path="vendor/rosen/external/yavta" name="imx_projects/android/vendor/rosen/external/yavta" />
   <project path="vendor/rosen/external/v4l-utils" name="imx_projects/android/vendor/rosen/external/v4l-utils" />
-
-  <!-- Rosen vendor projects -->
   <project path="vendor/rosen/external/fw_env" name="imx_projects/android/vendor/rosen/external/fw_env" />
   <project path="vendor/rosen/external/python3" name="imx_projects/android/vendor/rosen/external/python3" />
   <project path="vendor/rosen/external/memtester" name="imx_projects/android/vendor/rosen/external/memtester" />
@@ -41,6 +40,9 @@
   <project path="vendor/rosen/external/busybox" name="imx_projects/android/vendor/rosen/external/busybox" />
   <project path="vendor/rosen/external/capnproto" name="imx_projects/android/vendor/rosen/external/capnproto" />
   <project path="vendor/rosen/external/iproute2" name="imx_projects/android/vendor/rosen/external/iproute2" />
+  <project path="vendor/rosen/external/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  />
+
+  <!-- Rosen vendor projects -->
   <project path="vendor/rosen/hardware/spread_spectrum" name="imx_projects/android/vendor/rosen/hardware/spread_spectrum" />
   <project path="vendor/rosen/hardware/spidev-test" name="imx_projects/android/vendor/rosen/hardware/spidev-test" />
   <project path="vendor/rosen/hardware/fram" name="imx_projects/android/vendor/rosen/hardware/fram" />
@@ -95,7 +97,6 @@
   <project path="vendor/rosen/native/audio_test" name="imx_projects/android/vendor/rosen/native/audio_test" />
   <project path="vendor/rosen/native/plugin" name="imx_projects/android/vendor/rosen/native/plugin" />
   <project path="vendor/rosen/native/tools/rosen_xml" name="imx_projects/android/vendor/rosen/native/rosen_xml" />
-  <project path="vendor/rosen/external/i2c-tools" name="android/vendor/rosen/native/i2c-tools"  />
   <project path="vendor/rosen/native/ia_som_communicator" name="imx_projects/android/vendor/rosen/native/ia_som_communicator" />
   <project path="vendor/rosen/native/ia_som_fiber_detector" name="imx_projects/android/vendor/rosen/native/ia_som_fiber_detector" />
   <project path="vendor/rosen/native/pixel_refresh_handler" name="imx_projects/android/vendor/rosen/native/pixel_refresh_handler" />
