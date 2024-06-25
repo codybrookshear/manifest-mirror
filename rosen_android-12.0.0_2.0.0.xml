@@ -142,6 +142,7 @@
   <project path="vendor/rosen/packages/apps/ImageFrame" name="imx_projects/android/vendor/rosen/packages/apps/ImageFrame" />
   <project path="vendor/rosen/packages/apps/KeyExecutor" name="imx_projects/android/vendor/rosen/packages/apps/KeyExecutor" />
   <project path="vendor/rosen/packages/apps/FocusKeyboard" name="imx_projects/android/vendor/rosen/packages/apps/FocusKeyboard" />
+  <project path="vendor/rosen/packages/apps/RosenSdiService" name="imx_projects/android/vendor/rosen/packages/apps/RosenSdiService" />
   <project path="vendor/rosen/packages/apps/RosenSdiViewer" name="imx_projects/android/vendor/rosen/packages/apps/RosenSdiViewer" />
   <project path="vendor/rosen/packages/system_services/serial_port" name="imx_projects/android/vendor/rosen/packages/system_services/serial_port" />
   <project path="vendor/rosen/packages/system_services/power_state" name="imx_projects/android/vendor/rosen/packages/system_services/power_state" />
