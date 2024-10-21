@@ -73,6 +73,7 @@
   <project path="vendor/rosen/native/tools/registration_notifier" name="imx_projects/android/vendor/rosen/native/tools/registration_notifier" />
   <project path="vendor/rosen/native/tools/queue_thread_safe" name="imx_projects/android/vendor/rosen/native/tools/queue_thread_safe" />
   <project path="vendor/rosen/native/tools/linear_interpolator" name="imx_projects/android/vendor/rosen/native/tools/linear_interpolator" />
+  <project path="vendor/rosen/native/color_daemon" name="imx_projects/android/vendor/rosen/native/color_daemon" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" />
   <project path="vendor/rosen/native/state_save" name="imx_projects/android/vendor/rosen/native/state_save" />
