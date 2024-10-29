@@ -73,7 +73,6 @@
   <project path="vendor/rosen/native/tools/registration_notifier" name="imx_projects/android/vendor/rosen/native/tools/registration_notifier" />
   <project path="vendor/rosen/native/tools/queue_thread_safe" name="imx_projects/android/vendor/rosen/native/tools/queue_thread_safe" />
   <project path="vendor/rosen/native/tools/linear_interpolator" name="imx_projects/android/vendor/rosen/native/tools/linear_interpolator" />
-  <project path="vendor/rosen/native/color_daemon" name="imx_projects/android/vendor/rosen/native/color_daemon" />
   <project path="vendor/rosen/native/fan_manager" name="imx_projects/android/vendor/rosen/native/fan_manager" />
   <project path="vendor/rosen/native/state_manager" name="imx_projects/android/vendor/rosen/native/state_manager" />
   <project path="vendor/rosen/native/state_save" name="imx_projects/android/vendor/rosen/native/state_save" />
@@ -144,6 +143,7 @@
   <project path="vendor/rosen/packages/apps/FocusKeyboard" name="imx_projects/android/vendor/rosen/packages/apps/FocusKeyboard" />
   <project path="vendor/rosen/packages/apps/RosenSdiService" name="imx_projects/android/vendor/rosen/packages/apps/RosenSdiService" />
   <project path="vendor/rosen/packages/apps/RosenSdiViewer" name="imx_projects/android/vendor/rosen/packages/apps/RosenSdiViewer" />
+  <project path="vendor/rosen/packages/apps/SurfaceFlingerBridge" name="imx_projects/android/vendor/rosen/packages/apps/SurfaceFlingerBridge" />
   <project path="vendor/rosen/packages/system_services/serial_port" name="imx_projects/android/vendor/rosen/packages/system_services/serial_port" />
   <project path="vendor/rosen/packages/system_services/power_state" name="imx_projects/android/vendor/rosen/packages/system_services/power_state" />
   <project path="vendor/rosen/packages/system_services/rosen_cmd_language" name="imx_projects/android/vendor/rosen/packages/system_services/rosen_cmd_language" />
