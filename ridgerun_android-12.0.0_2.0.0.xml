@@ -22,5 +22,7 @@
   
   <!-- Rosen vendor projects -->
   <project path="vendor/rosen/scripts" name="imx_projects/android/vendor/rosen/scripts" />
+  <project path="vendor/rosen/packages/apps/RosenSdiService" name="imx_projects/android/vendor/rosen/packages/apps/RosenSdiService" />
+  <project path="vendor/rosen/packages/apps/RosenSdiViewer" name="imx_projects/android/vendor/rosen/packages/apps/RosenSdiViewer" />
 
 </manifest>
