@@ -5,8 +5,8 @@
     remote="rosen"
     sync-j="16" />
   <remote  name="rosen"
-    fetch="http://gerrit.rosenaviation.com:8080/"
-    review="http://gerrit.rosenaviation.com:8080/" />
+    fetch="https://gerrit.rosenaviation.com/"
+    review="https://gerrit.rosenaviation.com/" />
   <!-- Remote to fetch private repos via SSH -->
   <remote  name="signing_keys"
     fetch="ssh://gerrit.rosenaviation.com:29418/"
